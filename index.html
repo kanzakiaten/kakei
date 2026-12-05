@@ -3822,7 +3822,44 @@ onScroll();placeIndicator();
  if(document.readyState==='complete')boot();else addEventListener('load',boot);
 })();
 </script>
-<script id="pwa-boot">
+<style id="wide-css">/* ===== 横長画面(パソコン・Chromebook・タブレット横向き)用レイアウト。幅980px以上だけに効く ===== */
+@media (min-width:980px){
+ body{padding-left:240px}
+ /* 左のサイドバー */
+ .nav{left:0;right:auto;top:0;bottom:0;width:240px;transform:none;border-radius:0;border:0;border-right:1px solid var(--line);background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;padding:calc(22px + env(safe-area-inset-top)) 16px 20px;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;z-index:40}
+ .nav:before{content:"家計ポケット";display:block;padding:2px 14px 22px;font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+ .nav-inner{height:auto;display:flex;flex-direction:column;justify-content:flex-start;gap:6px;padding:0;margin:0;max-width:none;width:100%}
+ .nav button{flex-direction:row;justify-content:flex-start;align-items:center;gap:14px;width:100%;min-height:48px;padding:0 16px;font-size:14px;font-weight:700;border-radius:14px;color:var(--muted)}
+ .nav button:hover{background:color-mix(in srgb,var(--accent-soft) 60%,transparent)}
+ .nav button svg{width:22px;height:22px}
+ .nav-ind{display:none!important}
+ .nav button.active:not(.add-nav){background:var(--accent-soft);color:var(--accent)}
+ .nav .add-nav{order:-1;transform:none;margin-bottom:16px;justify-content:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 22px -8px rgba(90,77,240,.6)}
+ .nav .add-nav:hover{background:linear-gradient(135deg,var(--accent),var(--accent-2));filter:brightness(1.06)}
+ .nav .add-nav:active{transform:scale(.97)}
+ .add-disc{width:auto;height:auto;background:none;box-shadow:none;display:flex;align-items:center}
+ .add-disc svg{width:20px!important;height:20px!important}
+ .nav .add-nav span:last-child{margin-top:0}
+ /* 本文は広く */
+ .app-header,.monthbar{padding-left:max(32px,calc((100% - 1120px)/2 + 32px));padding-right:max(32px,calc((100% - 1120px)/2 + 32px))}
+ main{max-width:1184px;margin:0 auto;padding:8px 32px 56px;columns:2;column-gap:24px}
+ main>*{break-inside:avoid;-webkit-column-break-inside:avoid}
+ main>.balance-card,main>.page-intro,main>.q-mode-bar,main>.q-calendar-account,main>.q-month-summary,main>.q-footnote,main>.app-about,main>.setting-group-label.__x{column-span:all}
+ main>.section-head,main>.setting-group-label{break-after:avoid}
+ main>.card,main>section{margin-top:0;margin-bottom:16px}
+ /* 入力・詳細のシートは中央のカードとして表示 */
+ .overlay{align-items:center;padding:24px}
+ .dialog{border-radius:28px;margin-bottom:0;max-width:600px;padding-bottom:28px}
+ .sheet-handle{display:none}
+ .toast{bottom:32px}
+ .sync-banner{bottom:28px}
+}
+@media (min-width:1500px){
+ main{max-width:1280px;columns:3}
+ .app-header,.monthbar{padding-left:max(32px,calc((100% - 1216px)/2 + 32px));padding-right:max(32px,calc((100% - 1216px)/2 + 32px))}
+ main>.q-calendar,main>#qDayDetail{column-span:none}
+}
+</style><script id="pwa-boot">
 (function(){try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(_){}
 if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 /* iPhone: send "download" files to the share sheet (Save to Files) */
