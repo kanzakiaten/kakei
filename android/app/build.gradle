@@ -1,0 +1,40 @@
+plugins { id 'com.android.application' }
+
+def ksPath = System.getenv('KAKEI_KEYSTORE') ?: ''
+def ksPass = System.getenv('KAKEI_KEYSTORE_PASS') ?: ''
+
+android {
+    namespace 'io.github.kanzakiaten.kakei'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'io.github.kanzakiaten.kakei'
+        minSdk 24
+        targetSdk 34
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int)
+        versionName '7.7.' + (System.getenv('GITHUB_RUN_NUMBER') ?: '0')
+    }
+    signingConfigs {
+        release {
+            if (ksPath) {
+                storeFile file(ksPath)
+                storePassword ksPass
+                keyAlias 'kakei'
+                keyPassword ksPass
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.11.0'
+}

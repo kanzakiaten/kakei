@@ -1,0 +1,66 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    paths: ['android/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Prepare signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.KAKEI_KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.KAKEI_KEYSTORE_PASS }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$KEYSTORE_PASS" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/kakei.jks"
+            echo "KAKEI_KEYSTORE_PASS=$KEYSTORE_PASS" >> "$GITHUB_ENV"
+            echo "SIGNING_NOTE=固定の署名鍵で署名しています。次の版も上書きインストールできます。" >> "$GITHUB_ENV"
+          else
+            PASS=$(openssl rand -hex 16)
+            echo "::add-mask::$PASS"
+            keytool -genkeypair -keystore "$RUNNER_TEMP/kakei.jks" -alias kakei -keyalg RSA -keysize 2048 -validity 10000 \
+              -storepass "$PASS" -keypass "$PASS" -dname "CN=Kakei Pocket, C=JP"
+            echo "KAKEI_KEYSTORE_PASS=$PASS" >> "$GITHUB_ENV"
+            echo "SIGNING_NOTE=この版は使い捨ての署名鍵で署名しています。次の版を入れるときは、先にバックアップしてからアンインストールが必要です。" >> "$GITHUB_ENV"
+          fi
+          echo "KAKEI_KEYSTORE=$RUNNER_TEMP/kakei.jks" >> "$GITHUB_ENV"
+
+      - name: Build APK
+        working-directory: android
+        run: gradle --no-daemon assembleRelease
+
+      - name: Rename APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk kakei-pocket.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kakei-pocket-apk
+          path: kakei-pocket.apk
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="apk-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" kakei-pocket.apk \
+            --title "家計ポケット Android版 (${GITHUB_RUN_NUMBER})" \
+            --notes "画面はGitHub Pagesの最新版を読み込みます。${SIGNING_NOTE}" \
+            --latest
