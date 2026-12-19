@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3f4fa"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="家計ポケット"><meta name="format-detection" content="telephone=no"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; frame-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src https://yvvnhlxohpoohucnbfqa.supabase.co https://script.google.com https://script.googleusercontent.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'"><title>家計ポケット 7.6.0</title><style>:root{--bg:#f6f7fb;--surface:#fff;--ink:#20283b;--muted:#6e778a;--subtle:#8791a4;--accent:#365de7;--accent-soft:#edf1ff;--line:#e8ebf2;--input:#f6f8fc;--green:#197c64;--green-soft:#eaf5ef;--red:#ba3f50;--red-soft:#fff0f2;--hero:#17233b;--shadow:0 6px 24px rgba(24,38,72,.04);--nav-h:78px;color-scheme:light}
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3f4fa"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="家計ポケット"><meta name="format-detection" content="telephone=no"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; frame-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src https://yvvnhlxohpoohucnbfqa.supabase.co https://script.google.com https://script.googleusercontent.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'"><title>家計ポケット 7.7.0</title><style>:root{--bg:#f6f7fb;--surface:#fff;--ink:#20283b;--muted:#6e778a;--subtle:#8791a4;--accent:#365de7;--accent-soft:#edf1ff;--line:#e8ebf2;--input:#f6f8fc;--green:#197c64;--green-soft:#eaf5ef;--red:#ba3f50;--red-soft:#fff0f2;--hero:#17233b;--shadow:0 6px 24px rgba(24,38,72,.04);--nav-h:78px;color-scheme:light}
 :root[data-theme=dark]{--bg:#11151f;--surface:#1b2231;--ink:#f1f3fa;--muted:#a6afc2;--subtle:#9aa7bc;--accent:#8da7ff;--accent-soft:#293553;--line:#313b50;--input:#222c3e;--green:#8bdfbe;--green-soft:#203f38;--red:#ffacb9;--red-soft:#422a36;--hero:#233453;--shadow:none;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;color:var(--ink);background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,'Noto Sans JP','Segoe UI',sans-serif;font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;font-weight:400;overflow-wrap:anywhere}body.large{font-size:16px}button,input,select,textarea{font:inherit;color:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{border:0;background:transparent;cursor:pointer;border-radius:12px;min-height:48px;padding:10px 14px;font-weight:600;touch-action:manipulation}button:disabled{opacity:.42;cursor:default}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}h1,h2,h3,p{margin:0}h1{font-size:24px;letter-spacing:-.04em;font-weight:750;line-height:1.35}h2{font-size:16px;font-weight:700;letter-spacing:-.025em}h3{font-size:14px;font-weight:650}.app-header{max-width:560px;margin:auto;padding:20px 22px 10px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:750;letter-spacing:.01em}.brand-symbol{width:30px;height:32px;display:grid;place-items:center;background:var(--accent);color:white;border-radius:10px}.brand-symbol svg{width:20px;height:20px}.header-actions{display:flex;gap:2px}.icon-btn{width:48px;min-width:48px;height:48px;padding:12px;display:inline-grid;place-items:center;color:var(--muted)}.icon-btn svg{width:21px;height:21px}.monthbar{max-width:560px;margin:auto;padding:0 22px 14px;display:flex;align-items:center;gap:6px}.monthbar .month-heading{font-size:22px;font-weight:750;letter-spacing:-.05em;flex:1}.month-pill{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);font-size:12px;letter-spacing:.01em;min-height:42px;padding:7px 12px;border-radius:14px}.month-pill svg{width:14px;height:14px}.monthbar .icon-btn{width:36px;min-width:36px;padding:8px}.monthbar .month-controls{display:flex;align-items:center;margin-right:-10px}.month-compact{font-size:14px;flex:1;color:var(--muted);font-weight:550}main{max-width:560px;margin:auto;padding:0 20px calc(102px + env(safe-area-inset-bottom));min-height:70vh}.app-header.entry-header{padding-bottom:8px}.entry-header .brand{font-size:17px;gap:0}.entry-header .header-actions{font-size:11px;color:var(--muted)}body.writing .monthbar,body.writing .nav{display:none}body.writing main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}.section-title{margin:7px 0 21px}.sub,.tiny,.note{color:var(--muted)}.sub{font-size:12px;margin-top:6px}.tiny{font-size:11px;line-height:1.6}.note{font-size:12px;line-height:1.8;margin:15px 2px}.positive{color:var(--green)}.negative{color:var(--red)}.muted{color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:.06em;color:var(--muted)}.spacer{flex:1}.num{font-variant-numeric:tabular-nums;letter-spacing:-.03em}.balance-card{background:var(--hero);color:#fff;border-radius:22px;padding:22px 22px 19px;position:relative;overflow:hidden;box-shadow:0 12px 32px rgba(20,32,56,.12)}.balance-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.balance-label{font-size:12px;color:#dce4f4;font-weight:500;letter-spacing:.035em}.balance-top .icon-btn{margin:-12px -12px -12px 0;color:#cad5eb}.balance-top svg{width:19px;height:19px}.balance-value{font-size:clamp(34px,11.4vw,51px);font-weight:650;letter-spacing:-.05em;line-height:1.25;margin-top:7px;font-variant-numeric:tabular-nums;white-space:nowrap}.balance-value .currency{font-size:.49em;font-weight:500;margin-right:5px;vertical-align:.1em}.balance-value.is-negative{color:#ffc6cf}.balance-caption{font-size:10px;color:#bac8de;margin-top:6px}.balance-metrics{display:grid;grid-template-columns:1fr 1fr;margin-top:21px;padding-top:14px;border-top:1px solid #ffffff21;gap:14px}.balance-metrics>div{min-width:0}.balance-metrics small{display:flex;align-items:center;gap:5px;color:#c2cce0;font-size:10px}.balance-metrics strong{font-size:17px;letter-spacing:-.025em;font-weight:600;display:block;margin-top:2px;white-space:nowrap}.metric-dot{width:4px;height:4px;border-radius:50%;background:#a6b9ff;display:inline-block}.metric-dot.out{background:#c4cfdf}.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:23px 0 11px}.section-head .text-btn{margin:-8px -8px -8px 0}.section-head h2{font-size:15px}.text-btn{color:var(--accent);font-size:12px;min-height:44px;padding:9px 8px;display:inline-flex;align-items:center;justify-content:center;gap:5px}.text-btn svg{width:15px;height:15px}.transfer-card{display:flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;margin:13px 0 0;padding:13px 15px;gap:11px;box-shadow:var(--shadow)}.transfer-icon{display:grid;place-items:center;width:40px;height:45px;background:var(--accent-soft);color:var(--accent);border-radius:12px;flex-shrink:0}.transfer-icon svg{width:24px;height:24px}.transfer-main{flex:1;min-width:0}.transfer-main h3{color:var(--muted);font-size:11px;font-weight:500}.transfer-value{font-size:23px;font-weight:650;letter-spacing:-.04em;line-height:1.3;font-variant-numeric:tabular-nums;margin-top:3px}.transfer-unit{font-size:10px;color:var(--muted);margin-top:2px}.transfer-action{padding:4px;min-width:58px;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--muted);font-size:10px;font-weight:500}.check-ring{width:29px;height:29px;border:1.5px solid #c7cede;border-radius:50%;display:grid;place-items:center}.check-ring svg{width:16px;height:16px}.transfer-action.checked{color:var(--green)}.transfer-action.checked .check-ring{background:var(--green-soft);border-color:var(--green);color:var(--green)}.home-action{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}.primary{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;background:var(--accent);color:#fff;font-size:14px;min-height:52px;border-radius:14px;box-shadow:0 5px 12px rgba(54,93,231,.12)}:root[data-theme=dark] .primary{color:#111b37}.primary svg{width:20px;height:20px}.primary .arrow{margin-left:auto;width:16px}.home-action .primary{justify-content:flex-start;padding-left:18px}.secondary{background:var(--accent-soft);color:var(--accent)}.ghost{background:var(--surface);border:1px solid var(--line);color:var(--ink)}.danger{background:var(--red-soft);color:var(--red)}.actions{display:flex;gap:10px;align-items:stretch}.actions>button{flex:1;min-width:0}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:13px;box-shadow:var(--shadow)}.card.flush{padding:0;overflow:hidden}.quick-list{display:flex;gap:8px;overflow-x:auto;margin:13px 0 0;scrollbar-width:none}.quick-list::-webkit-scrollbar{display:none}.quick-pill{white-space:nowrap;background:var(--surface);border:1px solid var(--line);min-height:42px;padding:8px 13px;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:500;border-radius:11px;flex-shrink:0}.quick-pill svg{width:16px;height:16px;color:var(--accent)}.record-row{display:flex;align-items:center;gap:11px;width:100%;padding:14px 15px;min-height:77px;text-align:left;border-radius:0;font-weight:400}.record-row+.record-row{border-top:1px solid var(--line)}.category-icon{background:var(--input);color:var(--muted);width:37px;height:40px;border-radius:12px;display:grid;place-items:center;flex-shrink:0}.category-icon svg{width:20px;height:20px}.category-icon.refund{background:var(--green-soft);color:var(--green)}.record-info{flex:1;min-width:0}.record-title{font-size:13px;font-weight:600;display:block;line-height:1.45;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}.record-meta{font-size:10px;color:var(--muted);display:block;margin-top:3px}.record-money{font-size:15px;font-weight:650;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.02em}.record-money small{font-size:10px;display:block;color:var(--muted);font-weight:400;letter-spacing:0}.record-money.incoming{color:var(--green)}.home-foot{display:flex;justify-content:center;margin-top:14px}.info-foot{text-align:center;font-size:10px;color:var(--muted);margin:18px 0 0}.list-empty{padding:32px 19px;text-align:center;color:var(--muted);font-size:12px}.list-empty strong{display:block;color:var(--ink);font-size:14px;font-weight:600;margin-bottom:6px}.empty-symbol{width:52px;height:52px;background:var(--input);color:var(--subtle);border-radius:18px;display:grid;place-items:center;margin:0 auto 13px}.empty-symbol svg{width:25px;height:25px}.notice{padding:13px 15px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:12px;margin-bottom:14px}.notice button{margin-top:7px;padding:5px 0;min-height:36px}.privacy-mask{letter-spacing:3px}.nav{position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--line);z-index:20;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -3px 22px rgba(23,35,59,.025)}.nav-inner{max-width:560px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;height:var(--nav-h);padding:6px 10px 5px;align-items:center}.nav button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:7px 1px 2px;min-width:0;min-height:58px;border-radius:12px;color:var(--muted);font-size:10px;font-weight:500;position:relative}.nav button svg{width:21px;height:21px}.nav button.active{color:var(--accent);font-weight:750}.nav button.active:after{content:'';height:3px;width:3px;border-radius:50%;background:var(--accent);position:absolute;bottom:-1px}.nav .add-nav{padding-top:0;color:var(--accent)}.add-disc{width:44px;height:40px;border-radius:14px;background:var(--accent);color:#fff;display:grid;place-items:center;box-shadow:0 4px 12px rgba(54,93,231,.2)}.add-disc svg{width:25px!important;height:25px!important;stroke-width:2}.nav .add-nav span:last-child{margin-top:0}.pair{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 0}.pair+.pair{border-top:1px solid var(--line)}.pair .label{font-size:13px;min-width:0}.pair small{display:block;font-size:10px;color:var(--muted);margin-top:2px}.pair .value{text-align:right;font-size:17px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.pair.total{font-weight:700;padding-top:16px}.pair.total .value{color:var(--accent)}.segmented{padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;gap:3px}.segmented button{flex:1;min-height:42px;font-size:12px;color:var(--muted);padding:8px;border-radius:10px}.segmented button.selected{background:var(--ink);color:var(--surface)}.amount-stage{padding:21px 10px 15px;text-align:center}.amount-stage>label{display:block;color:var(--muted);font-size:11px;letter-spacing:.06em}.amount-input{display:flex;align-items:center;justify-content:center;gap:7px;margin:6px auto 0;max-width:100%}.amount-input span{font-size:26px;color:var(--subtle);line-height:1}.amount-input input{min-width:0;width:260px;max-width:calc(100% - 40px);padding:0;border:0;border-radius:0;background:transparent;text-align:center;font-size:clamp(37px,12vw,52px);line-height:1.3;font-weight:650;letter-spacing:-.035em;appearance:textfield;font-variant-numeric:tabular-nums;min-height:68px}.amount-input input::-webkit-inner-spin-button,.amount-input input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.amount-input input::placeholder{color:#bac2d0}.amount-input input:focus{outline:0}.amount-input:focus-within{border-bottom:2px solid var(--accent)}.amount-hint{font-size:10px;color:var(--muted);min-height:19px}.entry-card{padding:3px 16px;margin-top:8px}.field{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:center;min-height:62px;border-bottom:1px solid var(--line);padding:8px 0}.field:last-child{border-bottom:0}.field>label{font-size:12px;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:6px}.field>label svg{width:15px;height:15px}.control{min-width:0}.control input,.control select,.control textarea,input[type=month]{width:100%;min-width:0;max-width:100%;min-height:44px;border:1px solid transparent;background:transparent;padding:8px 0;border-radius:8px;font-size:14px;font-weight:500;color:var(--ink)}.control input:focus,.control select:focus,.control textarea:focus{border-color:var(--accent);padding-left:8px;background:var(--input)}.control input::placeholder,.control textarea::placeholder{color:var(--subtle);font-weight:400}.control input[type=date]{font-size:13px;appearance:none;-webkit-appearance:none;min-width:0}.control textarea{resize:vertical;min-height:60px}.field-choose{display:flex;justify-content:space-between;align-items:center;gap:5px;width:100%;padding:6px 0;text-align:left;font-size:13px}.field-choose svg:last-child{width:15px;height:15px;color:var(--subtle)}.field-choose .inline-cat{display:flex;align-items:center;gap:7px}.field-choose .inline-cat svg{color:var(--accent);width:18px;height:18px}.date-pills{display:flex;gap:6px;padding:2px 0 6px}.date-pills button{min-height:34px;padding:3px 12px;font-size:10px;border-radius:8px;background:var(--input);color:var(--muted)}.date-pills button.is-today{color:var(--accent);background:var(--accent-soft)}.entry-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.mini-field{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:11px 13px 7px;min-width:0}.mini-field label{font-size:10px;color:var(--muted);display:block}.mini-field select{width:100%;border:0;background:transparent;font-size:13px;font-weight:550;min-height:40px;padding:4px 0}.switch-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;padding:14px 0;cursor:pointer;font-size:12px;font-weight:600}.switch-row small{display:block;font-size:10px;color:var(--muted);font-weight:400;margin-top:3px;line-height:1.6}.switch{position:relative;display:inline-flex;align-items:center;flex-shrink:0;width:46px;min-height:44px}.switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:1;cursor:pointer}.switch>span{width:44px;height:26px;border-radius:20px;background:#dce1eb;position:relative;transition:background .15s}.switch>span:after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;background:#fff;border-radius:50%;box-shadow:0 1px 3px #0002;transition:transform .15s}.switch input:checked+span{background:var(--accent)}.switch input:checked+span:after{transform:translateX(18px)}.switch input:focus-visible+span{outline:3px solid var(--accent);outline-offset:3px}.record-switch{padding:0 15px;margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px}.entry-note{margin-top:11px}.entry-note summary{font-size:12px;color:var(--muted);cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;padding:10px 4px;list-style:none}.entry-note summary::-webkit-details-marker{display:none}.entry-note summary svg{width:16px;height:16px}.entry-note .field{border:0;background:var(--surface);padding:9px 14px;border-radius:12px}.entry-note .field>label{font-size:11px}.preview-balance{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 3px;font-size:11px;color:var(--muted)}.preview-balance strong{color:var(--ink);font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}.preview-balance strong.negative{color:var(--red)}.form-error{color:var(--red);font-size:12px;min-height:0;margin:4px 0}.form-error:not(:empty){padding:12px;background:var(--red-soft);border-radius:12px}.form-actions{position:fixed;bottom:0;left:0;right:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;background:var(--surface);border-top:1px solid var(--line);z-index:30;max-width:560px;margin:auto}.form-actions .primary{flex:1;min-width:0}.form-actions .ghost{width:112px;flex-shrink:0;font-size:11px}.form-actions .ghost svg{width:16px;height:16px}.entry-tools{display:flex;justify-content:space-between;gap:8px;margin:0}.entry-tools button{font-size:11px}.suggestions{display:flex;gap:6px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}.suggestions button{font-size:10px;white-space:nowrap;background:var(--input);border:1px solid var(--line);min-height:36px;padding:6px 10px;border-radius:9px}.search-field{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0 14px;margin-bottom:14px}.search-field svg{width:19px;height:19px;color:var(--subtle)}.search-field input{width:100%;min-width:0;min-height:50px;font-size:13px;background:transparent;border:0;outline:0}.filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:3px;margin:9px 0 10px}.filters button{min-height:40px;white-space:nowrap;padding:8px 13px;border-radius:10px;color:var(--muted);background:transparent;font-size:12px;font-weight:500}.filters button.active{background:var(--accent-soft);color:var(--accent);font-weight:650}.history-stat{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);padding:5px 1px 1px}.day-label{display:flex;align-items:center;justify-content:space-between;font-size:11px;font-weight:550;color:var(--muted);margin:22px 2px 8px}.day-label span{font-size:11px;font-weight:500}.hist-group{margin-top:0}.summary-metrics{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:14px}.stat-card{padding:17px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.stat-card small{font-size:10px;color:var(--muted)}.stat-card strong{display:block;font-size:23px;font-weight:650;margin-top:7px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.bar-row{display:grid;grid-template-columns:1fr auto;gap:8px 15px;margin:16px 0 22px}.bar-row:first-child{margin-top:0}.bar-row:last-child{margin-bottom:0}.bar-row .bar-label{font-size:12px;display:flex;align-items:center;gap:8px}.bar-label svg{width:17px;height:17px;color:var(--muted)}.bar-amount{font-size:14px;font-weight:600;letter-spacing:-.015em}.bar-track{height:5px;background:var(--input);border-radius:8px;grid-column:1 / -1;overflow:hidden}.bar-track>span{height:100%;display:block;background:var(--accent);border-radius:8px;min-width:0;transition:width .2s}.bar-track.incoming>span{background:var(--green)}.summary-total{border-top:1px solid var(--line);margin-top:19px;padding-top:15px;display:flex;justify-content:space-between;align-items:center;font-size:12px}.summary-total strong{font-size:16px}.setting-group-label{font-size:11px;font-weight:550;color:var(--muted);margin:24px 3px 8px}.setting-menu{display:flex;align-items:center;gap:12px;text-align:left;width:100%;padding:16px;min-height:78px;border-radius:0;font-weight:500}.setting-menu+.setting-menu{border-top:1px solid var(--line)}.menu-icon{width:35px;height:38px;display:grid;place-items:center;background:var(--input);color:var(--accent);border-radius:11px;flex-shrink:0}.menu-icon svg{width:19px;height:19px}.setting-menu>span:not(.menu-icon){flex:1;min-width:0}.setting-menu .title{font-size:13px;display:block;font-weight:600}.setting-menu small{font-size:10px;color:var(--muted);display:block;margin-top:3px}.setting-menu .chev{width:16px;height:16px;color:var(--subtle)}.settings-fields{padding:3px 16px}.settings-fields .field{grid-template-columns:110px minmax(0,1fr)}.settings-fields .switch-row{min-height:65px}.theme-switch{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;background:var(--input);padding:4px;border-radius:12px;margin:11px 0 2px}.theme-switch button{min-height:42px;font-size:11px;padding:7px 3px;color:var(--muted)}.theme-switch .selected{background:var(--surface);color:var(--accent);box-shadow:0 2px 6px #1520390a}.theme-switch svg{width:17px;height:17px;display:block;margin:0 auto 3px}.app-about{text-align:center;color:var(--muted);font-size:11px;margin-top:26px}.app-about strong{color:var(--ink);font-weight:600;font-size:12px}.config-block{border:1px solid var(--line);background:var(--surface);border-radius:16px;margin-top:13px;overflow:hidden}.config-block summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:65px;padding:13px 16px;cursor:pointer;list-style:none;font-weight:600;font-size:13px}.config-block summary::-webkit-details-marker{display:none}.config-block summary .group-name{display:flex;align-items:center;gap:8px}.config-block summary svg{width:19px;height:19px;color:var(--accent)}.config-block summary small{font-size:12px;color:var(--muted);font-weight:500}.config-block .config-inner{padding:0 16px 6px}.config-inner .field{grid-template-columns:minmax(0,1fr) 130px;gap:12px;min-height:58px}.config-inner input{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.config-inner .field>label{font-size:12px;color:var(--ink)}.config-total{display:flex;justify-content:space-between;padding:13px 2px;font-size:12px;color:var(--muted)}.config-total strong{font-size:17px;color:var(--ink)}.config-info{border-left:2px solid var(--accent);padding:2px 12px;font-size:11px;color:var(--muted);margin:20px 0;line-height:1.9}.overlay{position:fixed;inset:0;z-index:100;background:rgba(13,22,41,.46);display:flex;align-items:flex-end;justify-content:center;padding-top:30px;backdrop-filter:blur(3px)}.dialog{background:var(--surface);border-radius:24px 24px 0 0;padding:16px 24px calc(25px + env(safe-area-inset-bottom));width:100%;max-width:560px;max-height:92dvh;overflow-y:auto;box-shadow:0 -10px 60px #0d162921;animation:sheetIn .18s ease}.sheet-handle{width:35px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 20px}.dialog h2{font-size:20px}.dialog p{font-size:13px;color:var(--muted);margin:13px 0 22px;white-space:pre-wrap;line-height:1.85}.dialog .actions{margin-top:18px}.dialog input[type=month]{border:1px solid var(--line);background:var(--input);padding:14px;font-size:18px}.sheet-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.sheet-heading .icon-btn{margin:-12px -10px 0 0}.category-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.category-choice{display:flex;align-items:center;gap:9px;text-align:left;padding:13px 12px;background:var(--input);min-height:58px;border:1px solid transparent;font-size:12px;font-weight:500}.category-choice svg{color:var(--muted);width:20px;height:20px}.category-choice.selected{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}.category-choice.selected svg{color:var(--accent)}.sheet-note{font-size:11px;color:var(--muted);margin-top:10px}.toast{position:fixed;left:20px;right:20px;bottom:calc(91px + env(safe-area-inset-bottom));max-width:520px;margin:auto;z-index:160;background:#202a40;color:#fff;border-radius:14px;box-shadow:0 8px 30px #0002;display:none;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;font-size:12px;line-height:1.6}.toast.show{display:flex;animation:fadeIn .15s ease}.toast button{color:#bed0ff;min-height:36px;font-size:12px;white-space:nowrap;padding:4px 8px}.welcome{padding:24px 4px}.welcome-symbol{width:64px;height:68px;border-radius:22px;color:var(--accent);background:var(--accent-soft);display:grid;place-items:center;margin:10px 0 27px}.welcome-symbol svg{width:35px;height:35px}.welcome h1{font-size:32px;letter-spacing:-.055em;line-height:1.6;white-space:pre-line}.welcome>p{font-size:13px;color:var(--muted);line-height:1.9;margin:15px 0 26px}.welcome .primary{margin-top:16px}.welcome .ghost{width:100%;margin-top:10px}.welcome-demo{border:1px solid var(--line);background:var(--surface);border-radius:18px;padding:20px;margin:24px 0}.welcome-demo small{color:var(--muted);font-size:11px}.welcome-demo strong{font-size:35px;letter-spacing:-.05em;display:block;margin:5px 0}.welcome-demo .demo-bottom{font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}.more-help{font-size:12px;color:var(--muted);line-height:1.9}.more-help summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:550;color:var(--ink)}.more-help p{margin:8px 0}.kbd{font-size:11px;color:var(--muted)}.favorite-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:10px}.favorite-row+.favorite-row{border-top:1px solid var(--line)}.favorite-row>button:first-child{flex:1;text-align:left;font-size:12px;min-width:0}.favorite-row small{display:block;font-size:10px;color:var(--muted)}.preline{white-space:pre-line}
 @keyframes sheetIn{from{transform:translateY(24px);opacity:.6}to{transform:translateY(0);opacity:1}}@keyframes fadeIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
@@ -425,7 +425,56 @@ button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outli
 .dialog{scroll-padding-bottom:26px;overscroll-behavior:contain}.control input,.control select,.bp-form input,.bp-form select{scroll-margin-top:70px;scroll-margin-bottom:110px}
 @media(max-width:359px){.record-row{gap:8px;padding-left:12px;padding-right:12px}.record-money{font-size:13px}.sp-top{align-items:flex-start;flex-wrap:wrap}.wg-preview{padding:15px}.wg-preview-value{font-size:25px}}
 body.large .wg-preview{font-size:16px}body.large .wg-preview-value{font-size:31px}body.large .wg-preview-next,body.large .wg-notice,body.large .wg-sub{font-size:14px}body.large .wg-stamp{font-size:12px}
-</style><style id="pwa-ios">html{-webkit-text-size-adjust:100%}input,select,textarea{font-size:16px!important}button,.nav{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}body{overscroll-behavior-y:none}</style></head><body><header class="app-header"><div class="brand" id="brand"></div><div id="local" class="header-actions"></div></header><div class="monthbar" id="monthbar"></div><main id="main"></main><nav class="nav" aria-label="メインメニュー"><div class="nav-inner" id="nav"></div></nav><div id="toast" class="toast" role="status" aria-live="polite"></div><div id="overlayRoot"></div><input type="file" id="holidayFile" accept=".csv,text/csv" hidden><input type="file" id="importFile" accept=".json,application/json" hidden><script>
+</style><style id="pwa-ios">html{-webkit-text-size-adjust:100%}input,select,textarea{font-size:16px!important}button,.nav{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}body{overscroll-behavior-y:none}</style><style id="v8-style">
+/* v8: 残高合わせ・固定費の見直し */
+.v8-hero-btn{position:relative;display:flex;align-items:center;justify-content:center;gap:7px;width:100%;margin-top:14px;min-height:44px;border-radius:14px;background:rgba(255,255,255,.16);color:#fff;font-size:13px;font-weight:700;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.v8-hero-btn svg{width:17px;height:17px}.v8-hero-btn i{font-style:normal;font-size:11px;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:#fff;color:#c23550;display:inline-grid;place-items:center}
+.v8-acc-actions{margin:0 0 6px}.v8-acc-actions .secondary{min-height:48px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:7px}.v8-acc-actions svg{width:18px;height:18px}
+.q-kind.warn{background:var(--red-soft);color:var(--red)}
+.v8-review .q-account-row{gap:12px;min-height:72px}.v8-review .q-row-main strong{font-size:14px}.v8-review .q-row-main small{font-size:12px;color:var(--muted);font-weight:400}
+.rb-lead{font-size:13px!important;margin:0 0 14px!important}
+.rb-dates{display:flex;gap:6px;align-items:center;margin-bottom:12px}.rb-dates>button{min-height:40px;padding:6px 14px;border-radius:99px;background:var(--input);color:var(--muted);font-size:12px}.rb-dates>button.selected{background:var(--accent);color:#fff}
+:root[data-theme=dark] .rb-dates>button.selected{color:#111b37}
+.rb-pick{flex:1;min-width:0}.rb-pick .date-native{background:var(--input);border-radius:99px;padding:0 12px;height:40px}
+.rb-row{background:var(--input);border-radius:18px;padding:13px 14px;margin:10px 0;border:1.5px solid transparent;transition:border-color .2s}.rb-row.rb-filled{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.rb-off{opacity:.75}.rb-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.rb-head small{font-size:11px;color:var(--muted);white-space:nowrap}
+.rb-line{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:8px 0 6px}.rb-line b{color:var(--ink);font-variant-numeric:tabular-nums}
+.rb-input{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}.rb-input>label{font-size:12px;font-weight:650}.rb-input .yen-input{border:0}.rb-input .yen-input input{background:var(--surface);font-size:16px}
+.rb-same{min-height:44px;padding:6px 12px;border-radius:12px;background:var(--surface);color:var(--accent);font-size:12px}
+.rb-diff{font-size:12px;margin-top:6px}.rb-diff:empty{display:none}.rb-diff>span{display:flex;align-items:center;gap:5px}.rb-diff svg{width:15px;height:15px}.rb-diff b{font-size:15px;font-variant-numeric:tabular-nums}.rb-diff small{display:block;color:#805b10;margin-top:4px;line-height:1.6}:root[data-theme=dark] .rb-diff small{color:#f1cc82}
+.rb-wait{display:flex;gap:6px;align-items:flex-start;font-size:11px!important;line-height:1.7!important;margin:8px 0 0!important;color:var(--muted)}.rb-wait svg{width:15px;height:15px;margin-top:2px}
+.rb-mode{border:0;padding:0;margin:16px 0 6px}.rb-mode legend{font-size:12px;font-weight:650;margin-bottom:6px;padding:0}.rb-mode label{display:flex;gap:10px;align-items:flex-start;padding:10px 4px;cursor:pointer}.rb-mode input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex-shrink:0}.rb-mode strong{display:block;font-size:13px}.rb-mode small{display:block;font-size:11px;color:var(--muted);line-height:1.6}
+.rb-total{display:flex;justify-content:space-between;gap:8px;font-size:12px;padding:12px 2px 0;border-top:1px solid var(--line);margin-top:8px}.rb-total b{font-variant-numeric:tabular-nums}
+.fr-summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 12px}.fr-summary>div{background:var(--input);border-radius:16px;padding:13px 14px;min-width:0}.fr-summary small{display:block;font-size:11px;color:var(--muted)}.fr-summary strong{display:block;font-size:21px;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-top:3px;overflow-wrap:anywhere}.fr-summary span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.fr-saving{background:var(--green-soft);border-radius:16px;padding:10px 14px;margin-bottom:12px}.fr-saving>div{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:3px 0}.fr-saving b{font-variant-numeric:tabular-nums}
+.fr-list{border-radius:18px;background:var(--input);overflow:hidden;margin-bottom:8px}
+.fr-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:13px 14px;border-radius:0;font-weight:400}.fr-row+.fr-row{border-top:1px solid var(--line)}.fr-row>svg{width:15px;color:var(--muted)}
+.fr-main{flex:1;min-width:0;display:block}.fr-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.fr-top strong{font-size:14px;min-width:0}.fr-top b{font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}.fr-top b small{font-size:10px;color:var(--muted);font-weight:500;margin-left:1px}
+.fr-bar{display:block;height:5px;border-radius:5px;background:var(--line);margin:7px 0 6px;overflow:hidden}.fr-bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.fr-sub{display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:11px;color:var(--muted)}.fr-sub .badge{margin:0}
+.fr-tip{display:flex;gap:7px;align-items:flex-start;background:var(--accent-soft);color:var(--ink);border-radius:14px;padding:11px 12px;font-size:12px!important;margin:0 0 12px!important;line-height:1.7!important}.fr-tip svg{width:16px;height:16px;color:var(--accent);margin-top:2px}
+#frForm .yen-input{border:0}#frForm .yen-input input{font-size:17px}
+body.large .rb-head small,body.large .fr-sub,body.large .rb-wait{font-size:13px!important}body.large .fr-top strong{font-size:16px}
+@media(max-width:359px){.rb-input{grid-template-columns:1fr auto}.rb-input>label{grid-column:1/-1}.fr-summary strong{font-size:18px}}
+/* v8.1 ローン */
+.ln-hero{background:var(--hero);color:#fff;border-radius:22px;padding:18px 20px;margin-bottom:12px;box-shadow:var(--shadow-2)}.ln-hero small{display:block;font-size:12px;color:rgba(255,255,255,.82)}.ln-hero strong{display:block;font-size:34px;font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums;margin-top:4px}
+.ln-prog{display:block;height:6px;border-radius:6px;background:rgba(255,255,255,.25);margin-top:12px;overflow:hidden}.ln-prog i{display:block;height:100%;background:#fff;border-radius:6px}.ln-prog-label{display:block;font-size:11px;color:rgba(255,255,255,.85);margin-top:6px}
+.ln-stats strong{font-size:18px}
+.ln-chart{background:var(--input);border-radius:18px;padding:14px 12px 10px;margin:4px 0 10px}.ln-chart svg{width:100%;height:150px;display:block;overflow:visible}.ln-chart path{fill:none;stroke-width:2.4;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+path.ln-base{stroke:var(--muted);stroke-dasharray:5 4}path.ln-sim{stroke:var(--accent)}.ln-chart .ln-base:only-child{stroke:var(--accent);stroke-dasharray:none}
+.ln-ticks{position:relative;height:16px;font-size:10px;color:var(--muted);margin-top:4px}.ln-ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ln-legend{display:flex;gap:14px;justify-content:center;font-size:11px;color:var(--muted);margin-top:4px}.ln-legend span{display:flex;align-items:center;gap:5px}.ln-legend i{width:16px;height:0;border-top:2.5px solid var(--accent)}.ln-legend i.ln-base{border-top:2.5px dashed var(--muted)}
+.ln-chart:has(path:only-child) .ln-legend{display:none}
+.ln-table .ln-tr{display:grid;grid-template-columns:1.1fr 1fr .9fr 1.2fr;gap:6px;font-size:12px;padding:7px 2px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.ln-table .ln-tr span:not(:first-child){text-align:right}.ln-th{color:var(--muted);font-size:10px!important}
+.ln-preview{background:var(--input);border-radius:16px;padding:10px 14px;margin:14px 0 4px}.ln-preview>div{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:3px 0}.ln-preview b{font-variant-numeric:tabular-nums;text-align:right}.ln-preview.is-error{background:var(--red-soft);color:var(--red)}
+.ln-row .q-kind{flex-shrink:0}
+.sim-block{background:var(--input);border-radius:18px;padding:14px;margin-bottom:12px}.sim-block h3{font-size:14px;margin-bottom:4px}.sim-block .config-grid input,.sim-block .config-grid select{background:var(--surface)}.sim-block .segmented{background:var(--surface)}
+.sim-empty{text-align:center;font-size:12px;color:var(--muted);padding:16px 8px}
+.sim-hero{border-radius:18px;padding:15px 16px;margin-bottom:10px;background:var(--green-soft)}.sim-hero.bad{background:var(--red-soft)}.sim-hero small{display:block;font-size:12px;color:var(--muted)}.sim-hero strong{display:block;font-size:26px;font-weight:800;letter-spacing:-.04em;color:var(--green);font-variant-numeric:tabular-nums}.sim-hero.bad strong{color:var(--red)}.sim-hero span{display:block;font-size:13px;font-weight:600;margin-top:2px}
+.sim-compare{border-radius:16px;background:var(--input);padding:6px 14px;margin-bottom:10px}.sim-compare>div{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:8px 0;font-size:12px;font-variant-numeric:tabular-nums}.sim-compare>div+div{border-top:1px solid var(--line)}.sim-compare>div span:not(:first-child),.sim-compare b{text-align:right}.sim-compare>div>span:first-child{color:var(--muted)}.sim-h{font-size:10px!important;color:var(--muted)}
+@media(max-width:359px){.ln-table .ln-tr{font-size:11px}.sim-compare>div{font-size:11px}.ln-hero strong{font-size:29px}}
+</style>
+</head><body><header class="app-header"><div class="brand" id="brand"></div><div id="local" class="header-actions"></div></header><div class="monthbar" id="monthbar"></div><main id="main"></main><nav class="nav" aria-label="メインメニュー"><div class="nav-inner" id="nav"></div></nav><div id="toast" class="toast" role="status" aria-live="polite"></div><div id="overlayRoot"></div><input type="file" id="holidayFile" accept=".csv,text/csv" hidden><input type="file" id="importFile" accept=".json,application/json" hidden><script>
 
 
 /* Kakei Pocket public edition - integer-yen cash-flow engine. */
@@ -1094,6 +1143,35 @@ return {billingPlan,billingRoute,billingRows,billingRow,billingStatement,billing
 });
 
 
+</script>
+<script id="v8-core">
+/* v8: 残高の確認日と固定費の見直しメモを保存データに追加（既存データはそのまま）。 */
+(function(){
+ const C=KakeiCore,baseValidate=C.validate,baseEmpty=C.emptyState;
+ function extras(raw,o){
+  const x=raw&&typeof raw.v8==='object'&&!Array.isArray(raw.v8)?raw.v8:{},out={checks:{},reviews:[]},t=C.today();
+  const ids=new Set(o.accounts.map(a=>a.id));
+  if(x.checks&&typeof x.checks==='object'&&!Array.isArray(x.checks))for(const [k,d] of Object.entries(x.checks))if(ids.has(k)&&C.validDate(d)&&d<=t)out.checks[k]=d;
+  const exp=new Set(o.itemDefs.filter(d=>d.kind==='expense').map(d=>d.id)),seen=new Set();
+  if(Array.isArray(x.reviews))for(const r of x.reviews.slice(0,200)){
+   if(!r||typeof r!=='object'||!exp.has(r.itemId)||seen.has(r.itemId))continue;seen.add(r.itemId);
+   out.reviews.push({itemId:r.itemId,target:Number.isSafeInteger(r.target)&&r.target>=0&&r.target<=C.MAX?r.target:null,note:typeof r.note==='string'?r.note.slice(0,200):'',status:r.status==='done'?'done':'todo',updatedAt:typeof r.updatedAt==='string'?r.updatedAt.slice(0,40):''});
+  }
+  out.loans=[];const lids=new Set();
+  if(Array.isArray(x.loans))for(const l of x.loans.slice(0,20)){
+   if(!l||typeof l!=='object'||typeof l.id!=='string'||!/^[A-Za-z0-9_-]{1,80}$/.test(l.id)||lids.has(l.id))continue;
+   const int=(n,lo,hi)=>Number.isSafeInteger(n)&&n>=lo&&n<=hi;
+   if(typeof l.name!=='string'||!l.name.trim()||!int(l.balance,1,C.MAX)||!C.validDate(l.asOf)||!int(l.rate,0,30000)||!['annuity','principal'].includes(l.method))continue;
+   const day=l.day==='end'?'end':int(l.day,1,31)?l.day:27,payment=int(l.payment,1,C.MAX)?l.payment:null,count=int(l.count,1,600)?l.count:null;
+   if(l.method==='annuity'&&!payment&&!count||l.method==='principal'&&!count)continue;
+   lids.add(l.id);
+   out.loans.push({id:l.id,name:l.name.trim().slice(0,40),kind:['house','car','edu','other'].includes(l.kind)?l.kind:'other',original:int(l.original,1,C.MAX)?l.original:null,balance:l.balance,asOf:l.asOf,rate:l.rate,method:l.method,payment,count,day,itemId:typeof l.itemId==='string'&&exp.has(l.itemId)?l.itemId:'',note:typeof l.note==='string'?l.note.slice(0,200):'',updatedAt:typeof l.updatedAt==='string'?l.updatedAt.slice(0,40):''});
+  }
+  return out;
+ }
+ C.validate=function(raw){const o=baseValidate(raw);o.v8=extras(raw,o);return o};
+ C.emptyState=function(){const o=baseEmpty();o.v8={checks:{},reviews:[],loans:[]};return o};
+})();
 </script>
 <script id="spending-assist-model">
 /* 7.3: spending headroom and payment preparation. No new accounting entries. */
@@ -3100,6 +3178,387 @@ try{
  state=raw?C.validate(JSON.parse(raw)):C.emptyState();migration=false;
  if(migration)localStorage.setItem(KEY,JSON.stringify(state));
 }catch(e){state=C.emptyState();loadError='保存データを読み込めませんでした。元データは上書きしていません。バックアップを書き出してから復元してください。'}
+if(!icons.bank)icons.bank='<path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>';
+
+/* ===== v8: まとめて残高合わせ・固定費の見直し ===== */
+const V8_STALE_DAYS=30,V8_BIG_DIFF=10000;
+let rbState=null;
+function v8(){return state.v8||{checks:{},reviews:[],loans:[]}}
+function v8DayDiff(from,to=today()){const u=x=>Date.UTC(+x.slice(0,4),+x.slice(5,7)-1,+x.slice(8));return Math.round((u(to)-u(from))/864e5)}
+function v8LastCheck(id){
+ const a=state.accounts.find(x=>x.id===id);if(!a)return '';
+ const list=[v8().checks[id]||'',a.openingBalance!==null?a.openingDate:'',...(state.adjustments||[]).filter(x=>x.accountId===id).map(x=>x.date)].filter(d=>d&&d<=today());
+ return list.sort().at(-1)||'';
+}
+function v8CheckLabel(id){const d=v8LastCheck(id);if(!d)return '未確認';const n=v8DayDiff(d);return n<=0?'今日確認':short(d)+'（'+n+'日前）'}
+function v8Stale(){return state.accounts.filter(a=>a.openingBalance!==null&&a.openingDate<=today()).filter(a=>{const d=v8LastCheck(a.id);return !d||v8DayDiff(d)>=V8_STALE_DAYS})}
+function v8AppBalance(s,id,date){return C.balanceAt(s,date,false,C.events(s,date),date).byId[id]}
+function v8Unconfirmed(id,date){
+ return C.events(state).filter(e=>!e.recordOnly&&!e.forecastOnly&&(e.accountId===id||e.from===id||e.to===id)&&e.date&&e.date<=date&&(e.status==='pending'||e.status==='auto'&&e.date===date));
+}
+
+/* ---------- 残高をまとめて合わせる ---------- */
+function rbOpen(){rbState={date:today(),mode:'adjust',values:{},note:''};rbSheet()}
+function rbRead(){const f=$('#rbForm');if(!f||!rbState)return;rbState.note=f.elements.rb_note.value;rbState.mode=f.elements.rb_mode.value;for(const a of state.accounts){const el=f.elements['rb_'+a.id];if(el)rbState.values[a.id]=el.value}}
+function rbRow(a){
+ const date=rbState.date;
+ if(a.openingBalance===null||date<a.openingDate)return '<div class="rb-row rb-off"><div class="rb-head"><span class="q-account-name">'+icon(a.type==='bank'?'bank':'wallet')+esc(a.name)+'</span></div><p class="tiny">'+(a.openingBalance===null?'最初の残高が未設定です。口座の編集から登録してください。':esc(dateDisplay(a.openingDate))+'より前の日付は合わせられません。')+'</p></div>';
+ const app=v8AppBalance(state,a.id,date).balance,v=rbState.values[a.id]??'',wait=v8Unconfirmed(a.id,date);
+ return '<div class="rb-row" data-id="'+esc(a.id)+'" data-app="'+app+'"><div class="rb-head"><span class="q-account-name">'+icon(a.type==='bank'?'bank':'wallet')+esc(a.name)+'</span><small>前回の確認 '+esc(v8CheckLabel(a.id))+'</small></div>'+
+ '<div class="rb-line"><span>アプリの残高</span><b>'+esc(mm(app))+'</b></div>'+
+ '<div class="rb-input"><label for="rb_'+esc(a.id)+'">実際の残高</label><div class="yen-input"><span>¥</span><input id="rb_'+esc(a.id)+'" name="rb_'+esc(a.id)+'" type="number" inputmode="numeric" step="1" min="-1000000000" max="1000000000" placeholder="未入力なら変更しない" value="'+esc(v)+'"></div>'+btn('rbSame','一致','rb-same','data-id="'+esc(a.id)+'" aria-label="'+esc(a.name)+'はアプリの残高と一致"')+'</div>'+
+ '<div class="rb-diff" id="rbd_'+esc(a.id)+'" aria-live="polite"></div>'+
+ (wait.length?'<p class="rb-wait">'+icon('info')+'<span>確認していない入出金が'+wait.length+'件あります（'+wait.slice(0,3).map(e=>esc(e.description)).join('・')+(wait.length>3?' ほか':'')+'）。先に済んでいるか確認すると差額が正確になります。</span></p>':'')+
+ '</div>';
+}
+function rbSheet(){
+ const yest=shiftDate(today(),-1);
+ showSheet('<div class="sheet-heading"><h2>残高をまとめて合わせる</h2>'+btn('close',icon('close'),'icon-btn','aria-label="閉じる"')+'</div>'+
+ '<p class="rb-lead">銀行アプリや財布で確認した残高を入れてください。差額だけを記録し、確認日を残します。</p>'+
+ '<form id="rbForm" novalidate><div class="rb-dates">'+btn('rbDate','今日',rbState.date===today()?'selected':'','data-date="'+today()+'"')+btn('rbDate','昨日',rbState.date===yest?'selected':'','data-date="'+yest+'"')+'<label class="rb-pick">'+input('rb_date','date',rbState.date,'max="'+today()+'"')+'</label></div>'+
+ state.accounts.map(rbRow).join('')+
+ '<fieldset class="rb-mode"><legend>差額の記録方法</legend>'+
+ '<label><input type="radio" name="rb_mode" value="adjust" '+(rbState.mode==='adjust'?'checked':'')+'><span><strong>残高の修正として記録</strong><small>収入・支出の集計には含めません</small></span></label>'+
+ '<label><input type="radio" name="rb_mode" value="unknown" '+(rbState.mode==='unknown'?'checked':'')+'><span><strong>使途不明の支出・収入として記録</strong><small>「その他」として集計に含めます。後から内容を変更できます</small></span></label></fieldset>'+
+ '<div class="cf-field"><label for="rb_note">メモ</label><input id="rb_note" name="rb_note" type="text" maxlength="200" placeholder="銀行アプリで確認" value="'+esc(rbState.note)+'"></div>'+
+ '<div class="rb-total" id="rbTotal"></div><p class="form-error" id="rbError" role="alert"></p>'+
+ '<div class="actions">'+btn('close','キャンセル','ghost')+'<button class="primary" type="submit">保存する</button></div></form>','残高をまとめて合わせる');
+ rbUpdate();
+}
+function rbUpdate(){
+ const rows=[...document.querySelectorAll('#rbForm .rb-row[data-id]')];let filled=0,sum=0;
+ for(const r of rows){const el=r.querySelector('input'),out=r.querySelector('.rb-diff'),app=Number(r.dataset.app),n=Number(el.value);
+  if(el.value===''||!Number.isSafeInteger(n)){out.innerHTML='';r.classList.remove('rb-filled');continue}
+  filled++;const d=n-app;sum+=d;r.classList.add('rb-filled');
+  out.innerHTML=d===0?'<span class="positive">'+icon('check')+'一致しています</span>':'<span>差額 <b class="'+(d<0?'negative':'positive')+'">'+(d>0?'+':'')+esc(mm(d))+'</b></span>'+(Math.abs(d)>=V8_BIG_DIFF?'<small>1万円以上の差があります。記録漏れや未反映の予定がないか確認してください。</small>':'');
+ }
+ const t=$('#rbTotal');if(t)t.innerHTML=filled?'<span>'+filled+'口座を保存</span><b>差額の合計 '+(sum>0?'+':'')+esc(mm(sum))+'</b>':'<span class="muted">合わせる口座の残高を入力してください</span>';
+}
+function rbSave(form){
+ try{
+  rbRead();const date=rbState.date,mode=rbState.mode,note=rbState.note.trim(),items=[];
+  if(!validDate(date)||date>today())throw Error('確認した日は今日までの日付にしてください。');
+  for(const a of state.accounts){const v=rbState.values[a.id];if(v==null||v==='')continue;if(a.openingBalance===null||date<a.openingDate)continue;items.push([a.id,numberInput(v,{signed:true})])}
+  if(!items.length)throw Error('少なくとも1つの口座に実際の残高を入力してください。');
+  const before={adjustments:clone(state.adjustments||[]),transactions:clone(state.transactions),v8:clone(v8())};let changed=0,sum=0;
+  if(commit(s=>{
+   s.v8=s.v8||{checks:{},reviews:[]};
+   for(const [id,actual] of items){
+    const cur=v8AppBalance(s,id,date).balance,delta=actual-cur;
+    if(delta){changed++;sum+=delta;
+     if(mode==='unknown')s.transactions.push({...C.meta(),id:C.uid(),date,description:delta<0?'使途不明の支出（残高合わせ）':'使途不明の入金（残高合わせ）',amount:-delta,category:'その他',payer:s.preferences.payer||'共通',method:'その他',recordOnly:false,note,createdAt:new Date().toISOString(),cardId:'',accountId:id,status:'auto',actualDate:''});
+     else C.reconcile(s,id,actual,date,note);
+    }
+    if(!s.v8.checks[id]||s.v8.checks[id]<date)s.v8.checks[id]=date;
+   }
+  })){
+   closeModal();rbState=null;render();
+   toast(changed?changed+'口座の差額（合計 '+(sum>0?'+':'')+mm(sum)+'）を記録しました。':'すべて一致していました。確認日を記録しました。',()=>{if(commit(s=>{s.adjustments=before.adjustments;s.transactions=before.transactions;s.v8=before.v8}))render()});
+  }
+ }catch(e){const el=$('#rbError');if(el)el.textContent=e.message}
+}
+
+/* ---------- 固定費の見直し ---------- */
+const V8_TIPS={rent:'更新時期に家賃や更新料の条件を確認',communication:'使っているデータ量とプランが合っているか確認',electricity:'契約プランや契約容量を確認',gas:'料金プランやセット割を確認',water:'使用量の増減を確認',insurance:'保障の重複や不要になった特約を確認',subscription:'使っていないサービスがないか確認',loan:'金利や返済条件を確認',card:'カード請求の中身（年会費・定額払い）を確認'};
+function v8Review(id){return v8().reviews.find(r=>r.itemId===id)}
+function fixedData(){
+ const m0=today().slice(0,7),m1=shiftMonth(m0,11),prev=shiftMonth(m0,-1),all=C.events(state,endMonth(m1));
+ const byKey=new Map(),income=[];
+ for(const e of all){
+  if(e.recordOnly||e.originMonth<prev||e.originMonth>m1)continue;
+  if(e.origin==='income'&&e.originMonth>=m0){income.push(e);continue}
+  if(e.origin!=='bill')continue;
+  if(!byKey.has(e.key))byKey.set(e.key,{key:e.key,name:e.description,annual:0,count:0,prev:null,now:null,estimated:false});
+  const x=byKey.get(e.key);
+  if(e.originMonth===prev){x.prev=(x.prev||0)+e.amount;continue}
+  x.annual+=e.amount;x.count++;if(e.estimated)x.estimated=true;if(e.originMonth===m0)x.now=(x.now||0)+e.amount;
+ }
+ const items=[...byKey.values()].filter(x=>x.annual>0).sort((a,b)=>b.annual-a.annual);
+ for(const x of items){const r=v8Review(x.key);x.review=r||null;x.monthly=Math.round(x.annual/12);x.saving=r&&r.target!=null?Math.max(0,x.monthly-r.target)*12:0}
+ const annual=C.total(items.map(x=>x.annual)),inc=C.total(income.map(e=>e.amount));
+ return {m0,m1,items,annual,income:inc,ratio:inc?annual/inc:null,plan:C.total(items.filter(x=>x.review?.status==='todo').map(x=>x.saving)),done:C.total(items.filter(x=>x.review?.status==='done').map(x=>x.saving))};
+}
+function fixedSheet(){
+ const f=fixedData(),max=f.items[0]?.annual||1;
+ const rows=f.items.map(x=>{const r=x.review,up=x.now!=null&&x.prev!=null&&x.now>x.prev?x.now-x.prev:0;
+  return btn('fixedReviewEdit','<span class="fr-main"><span class="fr-top"><strong>'+esc(x.name)+'</strong><b>'+esc(mm(x.annual))+'<small>/年</small></b></span>'+
+  '<span class="fr-bar"><i style="width:'+Math.max(2,Math.round(x.annual/max*100))+'%"></i></span>'+
+  '<span class="fr-sub"><span>月あたり '+esc(mm(x.monthly))+(x.count<12?' ・年'+x.count+'回':'')+'</span>'+
+  (r?'<span class="badge '+(r.status==='done'?'good':'auto')+'">'+(r.status==='done'?'見直し済み':'見直し候補')+(x.saving?' '+'−'+esc(mm(x.saving))+'/年':'')+'</span>':'')+
+  (up?'<span class="badge warn">先月より +'+esc(mm(up))+'</span>':'')+(x.estimated?'<span class="badge quiet">カード見込み含む</span>':'')+'</span></span>'+icon('right'),'fr-row','data-id="'+esc(x.key)+'"')}).join('');
+ showSheet('<div class="sheet-heading"><h2>固定費の見直し</h2>'+btn('close',icon('close'),'icon-btn','aria-label="閉じる"')+'</div>'+
+ '<p class="rb-lead">'+esc(f.m0.slice(0,4)+'年'+Number(f.m0.slice(5))+'月〜'+f.m1.slice(0,4)+'年'+Number(f.m1.slice(5))+'月')+'の1年間に予定している引き落としの合計です。項目をタップすると見直しメモを残せます。</p>'+
+ (f.items.length?
+ '<div class="fr-summary"><div><small>年間の固定費</small><strong>'+esc(mm(f.annual))+'</strong><span>月あたり '+esc(mm(Math.round(f.annual/12)))+'</span></div><div><small>収入に占める割合</small><strong>'+(f.ratio==null?'—':Math.round(f.ratio*100)+'%')+'</strong><span>'+(f.income?'年間収入 '+esc(mm(f.income)):'収入予定が未登録')+'</span></div></div>'+
+ ((f.plan||f.done)?'<div class="fr-saving">'+(f.plan?'<div><span>見直し候補で減らせる見込み</span><b>'+esc(mm(f.plan))+'/年</b></div>':'')+(f.done?'<div><span>見直し済みの削減額</span><b class="positive">'+esc(mm(f.done))+'/年</b></div>':'')+'</div>':'')+
+ '<section class="fr-list">'+rows+'</section><p class="tiny">金額は登録済みの予定と、カード利用明細からの見込みで計算しています。未確定の月は直近の金額を使っています。</p>'
+ :'<div class="list-empty"><div class="empty-symbol">'+icon('repeat')+'</div><strong>引き落とし予定がありません</strong>家賃や通信費などの引き落としを登録すると、年間の固定費を確認できます。'+btn('cfStart','引き落としを登録','primary space-top','data-kind="expense"')+'</div>')+
+ '<div class="actions">'+btn('close','閉じる','ghost')+'</div>','固定費の見直し');
+}
+function fixedEditSheetV8(id){
+ const f=fixedData(),x=f.items.find(i=>i.key===id);if(!x)return;const r=x.review||{status:'',target:null,note:''};
+ showSheet('<div class="sheet-heading"><h2>'+esc(x.name)+'</h2>'+btn('fixedReview',icon('close'),'icon-btn','aria-label="一覧に戻る"')+'</div>'+
+ '<div class="fr-summary"><div><small>月あたり</small><strong>'+esc(mm(x.monthly))+'</strong></div><div><small>年間</small><strong>'+esc(mm(x.annual))+'</strong></div></div>'+
+ (V8_TIPS[id]?'<p class="fr-tip">'+icon('info')+'<span>'+esc(V8_TIPS[id])+'</span></p>':'')+
+ '<form id="frForm" data-id="'+esc(id)+'" novalidate>'+
+ '<div class="cf-field"><label for="fr_status">状態</label>'+select('fr_status',[['','見直ししない'],['todo','見直し候補'],['done','見直し済み']],r.status||'')+'</div>'+
+ '<div class="cf-field"><label for="fr_target">見直し後の月額（目安）</label><div class="yen-input"><span>¥</span><input id="fr_target" name="fr_target" type="number" inputmode="numeric" min="0" step="1" placeholder="例 '+Math.round(x.monthly*0.8)+'" value="'+(r.target??'')+'"></div><small id="fr_effect" class="tiny"></small></div>'+
+ '<div class="cf-field"><label for="fr_note">メモ</label><textarea id="fr_note" name="fr_note" maxlength="200" placeholder="例：プラン変更を検討、更新月は4月">'+esc(r.note||'')+'</textarea></div>'+
+ '<p class="tiny">メモと目安の金額は見直しの記録用です。実際の引き落とし額を変えるときは、予定の金額を変更してください。</p>'+
+ '<p class="form-error" id="frError" role="alert"></p><div class="actions">'+btn('fixedReview','戻る','ghost')+'<button class="primary" type="submit">保存する</button></div></form>','見直しメモ');
+ frEffect();
+}
+function frEffect(){const f=$('#frForm'),o=$('#fr_effect');if(!f||!o)return;const x=fixedData().items.find(i=>i.key===f.dataset.id),n=Number(f.elements.fr_target.value);o.textContent=f.elements.fr_target.value!==''&&Number.isSafeInteger(n)&&n>=0&&x?(n<x.monthly?'年間 '+mm((x.monthly-n)*12)+' 減らせる見込み':'今の月額以上です'):''}
+function frSave(form){
+ try{const id=form.dataset.id,status=form.elements.fr_status.value,tv=form.elements.fr_target.value,target=tv===''?null:numberInput(tv),note=form.elements.fr_note.value.trim().slice(0,200);
+  if(commit(s=>{s.v8=s.v8||{checks:{},reviews:[]};s.v8.reviews=s.v8.reviews.filter(r=>r.itemId!==id);if(status)s.v8.reviews.push({itemId:id,target,note,status,updatedAt:new Date().toISOString()})})){render();fixedSheet();toast(status?'見直しメモを保存しました。':'見直しメモを外しました。')}
+ }catch(e){$('#frError').textContent=e.message}
+}
+
+/* ---------- 画面への組み込み ---------- */
+function v8HomeSection(){
+ if(!state.accounts.length)return '';
+ const f=fixedData(),stale=v8Stale(),cands=f.items.filter(x=>x.review?.status==='todo').length;
+ const last=state.accounts.map(a=>v8LastCheck(a.id)).filter(Boolean).sort()[0];
+ return qSection('家計の見直し')+'<section class="card q-account-list v8-review">'+
+ btn('fixedReview','<span class="q-kind">'+icon('repeat')+'</span><span class="q-row-main"><strong>固定費の見直し</strong><small>'+(f.items.length?'年間 '+esc(mm(f.annual))+(cands?' ・候補 '+cands+'件':''):'引き落とし予定を登録すると表示')+'</small></span>'+icon('right'),'q-account-row')+
+ btn('rbOpen','<span class="q-kind '+(stale.length?'warn':'')+'">'+icon('bank')+'</span><span class="q-row-main"><strong>残高をまとめて合わせる</strong><small>'+(stale.length?esc(stale.map(a=>a.name).slice(0,2).join('・'))+(stale.length>2?' ほか':'')+'の確認から'+V8_STALE_DAYS+'日以上':last?'いちばん古い確認 '+esc(short(last)):'銀行の残高と照合')+'</small></span>'+icon('right'),'q-account-row')+
+ '</section>';
+}
+const v8OldHome=home;
+home=function(){
+ const b=document.createElement('div');b.innerHTML=v8OldHome();
+ const hero=b.querySelector('.q-balance');
+ if(hero&&state.accounts.length){const stale=v8Stale().length;hero.insertAdjacentHTML('beforeend',btn('rbOpen',icon('check')+'<span>銀行の残高と合わせる</span>'+(stale?'<i>'+stale+'</i>':''),'v8-hero-btn',stale?'aria-label="銀行の残高と合わせる（確認が古い口座 '+stale+'件）"':''))}
+ const sec=v8HomeSection(),util=b.querySelector('.q-utilities');
+ if(sec){if(util)util.insertAdjacentHTML('beforebegin',sec);else b.insertAdjacentHTML('beforeend',sec)}
+ return b.innerHTML;
+};
+const v8OldAccounts=accounts;
+accounts=function(){
+ const b=document.createElement('div');b.innerHTML=v8OldAccounts();
+ const intro=b.querySelector('.page-intro');if(intro&&state.accounts.length)intro.insertAdjacentHTML('afterend','<div class="v8-acc-actions">'+btn('rbOpen',icon('check')+' 残高をまとめて合わせる','secondary full')+'</div>');
+ b.querySelectorAll('.account-card').forEach(card=>{const id=card.querySelector('[data-action=reconcile]')?.dataset.id,foot=card.querySelector('.account-footer .tiny');if(id&&foot)foot.insertAdjacentHTML('beforeend','<br>前回の確認 '+esc(v8CheckLabel(id)))});
+ return b.innerHTML;
+};
+// 1口座ずつの「銀行の残高に合わせる」でも確認日を残す
+const v8OldSaveReconcile=saveReconcile;
+saveReconcile=function(form){const id=form.dataset.id;v8OldSaveReconcile(form);if(!$('#reconcileForm')&&state.accounts.some(a=>a.id===id)){const d=today();if(commit(s=>{s.v8=s.v8||{checks:{},reviews:[]};if(!s.v8.checks[id]||s.v8.checks[id]<d)s.v8.checks[id]=d}))render()}};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-action]');if(!b)return;const a=b.dataset.action;
+ if(!['rbOpen','rbDate','rbSame','fixedReview','fixedReviewEdit'].includes(a))return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(a==='rbOpen')rbOpen();
+ if(a==='rbDate'){rbRead();rbState.date=b.dataset.date;rbSheet()}
+ if(a==='rbSame'){const r=b.closest('.rb-row'),el=r&&r.querySelector('input');if(el){el.value=r.dataset.app;rbUpdate()}}
+ if(a==='fixedReview')fixedSheet();
+ if(a==='fixedReviewEdit')fixedEditSheetV8(b.dataset.id);
+},true);
+document.addEventListener('submit',e=>{const h={rbForm:rbSave,frForm:frSave}[e.target.id];if(h){e.preventDefault();e.stopImmediatePropagation();h(e.target)}},true);
+document.addEventListener('input',e=>{if(e.target.closest('#rbForm'))rbUpdate();if(e.target.id==='fr_target')frEffect()},true);
+document.addEventListener('change',e=>{if(e.target.id==='rb_date'){const d=e.target.value;if(validDate(d)&&d<=today()){rbRead();rbState.date=d;rbSheet()}else{e.target.value=rbState.date;syncDateLabels()}}},true);
+
+
+
+/* ===== v8.1: ローン残高とシミュレーター ===== */
+const LOAN_KINDS=[['house','住宅ローン','home'],['car','自動車ローン','car'],['edu','教育ローン','bag'],['other','その他のローン','card']];
+let loanSim=null;
+function loans(){return v8().loans||[]}
+function loanKind(k){return LOAN_KINDS.find(x=>x[0]===k)||LOAN_KINDS[3]}
+function rateText(r){return (r/1000).toFixed(3).replace(/\.?0+$/,'')+'%'}
+function parseRate(v){const t=String(v).trim().replace('％','').replace('%','');if(!/^\d{1,2}(\.\d{1,3})?$/.test(t))throw Error('年利は 0.875 のように、小数第3位までの%で入力してください。');const n=Math.round(Number(t)*1000);if(n>30000)throw Error('年利は30%以下で入力してください。');return n}
+function payDate(m,day){const last=Number(endMonth(m).slice(8));return m+'-'+C.pad(day==='end'?last:Math.min(day,last))}
+function firstPay(asOf,day){let m=asOf.slice(0,7),d=payDate(m,day);if(d<=asOf){m=shiftMonth(m,1);d=payDate(m,day)}return d}
+function annuityPay(bal,r,n){if(n<=0)return bal;if(!r)return Math.ceil(bal/n);return Math.ceil(bal*r/(1-Math.pow(1+r,-n)))}
+function ymText(n){const y=Math.floor(n/12),m=n%12;return (y?y+'年':'')+(m||!y?m+'か月':'')}
+/* 返済予定を計算。opts: prepay(円) prepayAt(何回目の返済の前か 0=次回) mode('short'|'reduce') rate(新しい年利) payment(新しい月額) */
+function loanSchedule(L,o={}){
+ let bal=L.balance,rate=L.rate,r=rate/100000/12,date=firstPay(L.asOf,L.day),rows=[],count=L.count;
+ let pay=L.method==='annuity'?(L.payment||annuityPay(bal,r,count)):null,princ=L.method==='principal'?Math.ceil(bal/count):null;
+ if(L.method==='annuity'&&!count){count=0;let b=bal;for(;b>0&&count<600;count++){const p=pay-Math.floor(b*r);if(p<=0)break;b-=p}}
+ if(o.rate!=null&&o.rate!==rate){rate=o.rate;r=rate/100000/12;if(L.method==='annuity'&&o.payment==null)pay=annuityPay(bal,r,count)}
+ if(o.payment!=null&&L.method==='annuity')pay=o.payment;
+ let error='';
+ for(let i=0;bal>0&&i<720;i++){
+  if(o.prepay&&i===(o.prepayAt||0)){const a=Math.min(o.prepay,bal);bal-=a;rows.prepaid=a;rows.prepayDate=date;
+   if(bal<=0)break;
+   const left=Math.max(1,count-i);
+   if(o.mode==='reduce'){if(L.method==='annuity')pay=annuityPay(bal,r,left);else princ=Math.ceil(bal/left)}
+  }
+  const interest=Math.floor(bal*r);let p;
+  if(L.method==='annuity'){p=Math.min(bal,pay-interest);if(p<=0){error='毎月の返済額が利息より少ないため、残高が減りません。';break}}
+  else p=Math.min(bal,princ);
+  bal-=p;rows.push({date,interest,principal:p,payment:p+interest,balance:bal});
+  date=payDate(shiftMonth(date.slice(0,7),1),L.day);
+ }
+ if(bal>0&&!error)error='60年以内に完済しない設定です。返済額や回数を確認してください。';
+ const interest=C.total(rows.map(x=>x.interest));
+ return {rows,error,interest,paid:C.total(rows.map(x=>x.payment)),end:rows.at(-1)?.date||'',months:rows.length,first:rows[0]?.payment||0,regular:rows.length>1?rows[1].payment:rows[0]?.payment||0,prepaid:rows.prepaid||0,prepayDate:rows.prepayDate||''};
+}
+function loanNow(L,d=today()){
+ const s=loanSchedule(L),past=s.rows.filter(x=>x.date<=d),future=s.rows.filter(x=>x.date>d);
+ return {s,balance:past.length?past.at(-1).balance:L.balance,paidCount:past.length,left:future.length,leftInterest:C.total(future.map(x=>x.interest)),next:future[0]||null,end:s.end,stale:past.length>0};
+}
+function loanItemAmount(L){if(!L.itemId)return null;const m=today().slice(0,7),e=C.events(state,endMonth(m)).find(e=>e.origin==='bill'&&e.key===L.itemId&&e.originMonth===m);return e?e.amount:null}
+function loanChart(lines,h=150){
+ const all=lines.flatMap(l=>l.pts);if(!all.length)return '';
+ const maxX=Math.max(...all.map(p=>p[0]),1),maxY=Math.max(...all.map(p=>p[1]),1),W=320,H=h;
+ const path=pts=>pts.map((p,i)=>(i?'L':'M')+(p[0]/maxX*W).toFixed(1)+' '+(H-p[1]/maxY*(H-8)).toFixed(1)).join(' ');
+ const years=Math.ceil(maxX/12),step=years>20?10:years>8?5:years>3?2:1;let ticks='';for(let y=step;y*12<=maxX;y+=step)ticks+='<span style="left:'+(y*12/maxX*100).toFixed(1)+'%">'+y+'年</span>';
+ return '<div class="ln-chart"><svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="残高の推移">'+lines.map(l=>'<path d="'+path(l.pts)+'" class="'+l.cls+'"/>').join('')+'</svg><div class="ln-ticks">'+ticks+'</div><div class="ln-legend">'+lines.map(l=>'<span><i class="'+l.cls+'"></i>'+esc(l.label)+'</span>').join('')+'</div></div>';
+}
+function balPts(L,s){return [[0,L.balance],...s.rows.map((x,i)=>[i+1,x.balance])]}
+
+/* ---------- 一覧 ---------- */
+function loansSheet(){
+ const list=loans().map(L=>[L,loanNow(L)]),sum=C.total(list.map(([,n])=>n.balance));
+ showSheet('<div class="sheet-heading"><h2>ローン</h2>'+btn('close',icon('close'),'icon-btn','aria-label="閉じる"')+'</div>'+
+ (list.length?'<div class="fr-summary"><div><small>ローン残高の合計</small><strong>'+esc(mm(sum))+'</strong><span>'+esc(short(today()))+' 時点の見込み</span></div><div><small>毎月の返済</small><strong>'+esc(mm(C.total(list.map(([,n])=>n.next?.payment||0))))+'</strong><span>次回の返済額の合計</span></div></div>'+
+ '<section class="fr-list">'+list.map(([L,n])=>{const k=loanKind(L.kind),pct=L.original?Math.max(0,Math.min(100,Math.round((1-n.balance/L.original)*100))):null;
+  return btn('loanDetail','<span class="q-kind">'+icon(k[2])+'</span><span class="fr-main"><span class="fr-top"><strong>'+esc(L.name)+'</strong><b>'+esc(mm(n.balance))+'</b></span>'+(pct!=null?'<span class="fr-bar"><i style="width:'+pct+'%"></i></span>':'')+'<span class="fr-sub"><span>'+(n.end?'完済予定 '+esc(n.end.slice(0,4)+'年'+Number(n.end.slice(5,7))+'月'):'返済条件を確認')+' ・年'+esc(rateText(L.rate))+(pct!=null?' ・'+pct+'%返済済み':'')+'</span></span></span>'+icon('right'),'fr-row ln-row','data-id="'+esc(L.id)+'"')}).join('')+'</section>'
+ :'<div class="list-empty"><div class="empty-symbol">'+icon('home')+'</div><strong>ローンが登録されていません</strong>残高・金利・返済額を入れると、完済日や利息、繰上げ返済の効果を計算できます。</div>')+
+ '<div class="actions">'+btn('close','閉じる','ghost')+btn('loanEdit',icon('plus')+' ローンを追加','primary')+'</div>','ローン');
+}
+
+/* ---------- 登録・編集 ---------- */
+function loanEditSheet(id=''){
+ const L=loans().find(x=>x.id===id)||{name:'',kind:'house',original:null,balance:'',asOf:today(),rate:null,method:'annuity',payment:null,count:null,day:27,itemId:'loan',note:''};
+ const items=[['','連動しない'],...C.defs(state).filter(d=>d.kind==='expense'&&C.activeDef(d,today().slice(0,7))).map(d=>[d.id,d.name])];
+ const days=[...Array(31)].map((_,i)=>[String(i+1),(i+1)+'日']).concat([['end','月末']]);
+ showSheet('<div class="sheet-heading"><h2>'+(id?'ローンを編集':'ローンを追加')+'</h2>'+btn(id?'loanDetail':'loans',icon('close'),'icon-btn','aria-label="戻る"'+(id?' data-id="'+esc(id)+'"':''))+'</div>'+
+ '<form id="loanForm" data-id="'+esc(id)+'" novalidate class="cf-form">'+
+ '<div class="cf-field"><label for="ln_name">名前</label><input id="ln_name" name="ln_name" maxlength="40" placeholder="例：住宅ローン（〇〇銀行）" value="'+esc(L.name)+'"></div>'+
+ '<div class="cf-field"><label for="ln_kind">種類</label>'+select('ln_kind',LOAN_KINDS.map(x=>[x[0],x[1]]),L.kind)+'</div>'+
+ '<div class="config-grid"><label>今の残高（円）<input id="ln_balance" name="ln_balance" type="number" inputmode="numeric" min="1" step="1" placeholder="返済明細の残高" value="'+(L.balance??'')+'"></label><label>残高の確認日'+input('ln_asOf','date',L.asOf,'max="'+today()+'"')+'</label></div>'+
+ '<p class="tiny">返済明細や借入先のアプリに出ている「この日の返済後の残高」を入れてください。</p>'+
+ '<div class="config-grid"><label>年利（%）<input id="ln_rate" name="ln_rate" type="text" inputmode="decimal" placeholder="例 0.875" value="'+(L.rate!=null?esc((L.rate/1000).toString()):'')+'"></label><label>返済日'+select('ln_day',days,String(L.day))+'</label></div>'+
+ '<div class="cf-field"><span class="cf-label">返済方式</span><div class="segmented">'+btn('lnMethod','元利均等（毎月同じ額）',L.method==='annuity'?'selected':'','data-m="annuity"')+btn('lnMethod','元金均等',L.method==='principal'?'selected':'','data-m="principal"')+'</div><input type="hidden" name="ln_method" value="'+esc(L.method)+'"></div>'+
+ '<div class="config-grid"><label id="ln_payLabel">毎月の返済額（円）<input id="ln_payment" name="ln_payment" type="number" inputmode="numeric" min="1" step="1" value="'+(L.payment??'')+'"></label><label>残りの返済回数<input id="ln_count" name="ln_count" type="number" inputmode="numeric" min="1" max="600" step="1" placeholder="例 300" value="'+(L.count??'')+'"></label></div>'+
+ '<p class="tiny" id="ln_methodHelp"></p>'+
+ '<details class="cf-options"'+(L.original||L.note||L.itemId?' open':'')+'><summary>詳しく設定</summary>'+
+ '<div class="cf-field"><label for="ln_original">最初の借入額（任意）</label><input id="ln_original" name="ln_original" type="number" inputmode="numeric" min="1" step="1" placeholder="返済の進み具合の表示に使います" value="'+(L.original??'')+'"></div>'+
+ '<div class="cf-field"><label for="ln_item">引き落とし予定の項目</label>'+select('ln_item',items,L.itemId)+'<small>選んだ項目の今月の金額と、ローンの返済額が合っているか表示します。</small></div>'+
+ '<div class="cf-field"><label for="ln_note">メモ</label><input id="ln_note" name="ln_note" maxlength="200" placeholder="例：固定期間は2030年3月まで" value="'+esc(L.note)+'"></div></details>'+
+ '<div class="ln-preview" id="lnPreview"></div><p class="form-error" id="lnError" role="alert"></p>'+
+ '<div class="actions">'+(id?btn('loanDelete','削除','danger','data-id="'+esc(id)+'"'):btn('loans','キャンセル','ghost'))+'<button class="primary" type="submit">保存する</button></div></form>','ローンの設定');
+ lnFormUpdate();
+}
+function lnRead(strict=true){
+ const f=$('#loanForm').elements,num=(v,o)=>v===''?null:numberInput(v,o);
+ const name=f.ln_name.value.trim();if(strict&&!name)throw Error('名前を入力してください。');
+ const L={id:$('#loanForm').dataset.id||C.uid(),name:name||'ローン',kind:f.ln_kind.value,balance:num(f.ln_balance.value,{positive:true}),asOf:f.ln_asOf.value,rate:f.ln_rate.value===''?null:parseRate(f.ln_rate.value),method:f.ln_method.value,payment:null,count:null,day:f.ln_day.value==='end'?'end':Number(f.ln_day.value),original:num(f.ln_original.value,{blank:true,positive:true}),itemId:f.ln_item.value,note:f.ln_note.value.trim().slice(0,200),updatedAt:new Date().toISOString()};
+ if(!L.balance)throw Error('今の残高を入力してください。');if(!validDate(L.asOf)||L.asOf>today())throw Error('残高の確認日は今日までの日付にしてください。');if(L.rate==null)throw Error('年利を入力してください（無利息なら 0）。');
+ const c=f.ln_count.value===''?null:Number(f.ln_count.value);if(c!=null&&(!Number.isInteger(c)||c<1||c>600))throw Error('残りの返済回数は1〜600回で入力してください。');
+ if(L.method==='annuity'){L.payment=num(f.ln_payment.value,{blank:true,positive:true});L.count=c;if(!L.payment&&!L.count)throw Error('毎月の返済額か、残りの返済回数のどちらかを入力してください。');if(L.payment&&L.count)L.count=null}
+ else{L.count=c;if(!L.count)throw Error('元金均等では、残りの返済回数を入力してください。')}
+ return L;
+}
+function lnFormUpdate(){
+ const f=$('#loanForm');if(!f)return;const m=f.elements.ln_method.value,pay=$('#ln_payLabel');
+ pay.style.display=m==='annuity'?'':'none';
+ $('#ln_methodHelp').textContent=m==='annuity'?'返済額と回数はどちらか一方で計算できます。両方わかる場合は返済額を優先します。':'元金均等は、毎月の元金が同じで、利息の分だけ返済額が少しずつ減ります。';
+ const out=$('#lnPreview');try{const L=lnRead(false),s=loanSchedule(L);if(s.error)throw Error(s.error);
+  out.innerHTML='<div><span>完済予定</span><b>'+esc(s.end.slice(0,4)+'年'+Number(s.end.slice(5,7))+'月')+'（あと'+ymText(s.months)+'）</b></div><div><span>次回の返済額</span><b>'+esc(mm(s.first))+'</b></div><div><span>これから払う利息</span><b>'+esc(mm(s.interest))+'</b></div>';out.classList.remove('is-error')}
+ catch(e){out.innerHTML='<div><span>'+esc(e.message)+'</span></div>';out.classList.add('is-error')}
+}
+function loanSave(form){
+ try{const L=lnRead(),s=loanSchedule(L);if(s.error)throw Error(s.error);
+  if(commit(s2=>{s2.v8.loans=s2.v8.loans||[];const i=s2.v8.loans.findIndex(x=>x.id===L.id);if(i>=0)s2.v8.loans[i]=L;else{if(s2.v8.loans.length>=20)throw Error('ローンは20件まで登録できます。');s2.v8.loans.push(L)}})){render();loanDetailSheet(L.id);toast('ローンを保存しました。')}
+ }catch(e){$('#lnError').textContent=e.message}
+}
+
+/* ---------- 詳細 ---------- */
+function loanDetailSheet(id){
+ const L=loans().find(x=>x.id===id);if(!L){loansSheet();return}
+ const n=loanNow(L),k=loanKind(L.kind),item=loanItemAmount(L),pct=L.original?Math.max(0,Math.min(100,Math.round((1-n.balance/L.original)*100))):null;
+ const rows=n.s.rows.filter(x=>x.date>today());
+ showSheet('<div class="sheet-heading"><h2>'+esc(L.name)+'</h2>'+btn('loans',icon('close'),'icon-btn','aria-label="一覧に戻る"')+'</div>'+
+ '<div class="ln-hero"><small>'+esc(k[1])+' ・ '+esc(short(today()))+' 時点の残高（見込み）</small><strong>'+esc(mm(n.balance))+'</strong>'+(pct!=null?'<span class="ln-prog"><i style="width:'+pct+'%"></i></span><span class="ln-prog-label">借入額 '+esc(mm(L.original))+' のうち '+pct+'% 返済済み</span>':'')+'</div>'+
+ (n.s.error?'<div class="notice caution-box">'+esc(n.s.error)+'</div>':
+ '<div class="fr-summary ln-stats"><div><small>完済予定</small><strong>'+esc(n.end.slice(0,4)+'年'+Number(n.end.slice(5,7))+'月')+'</strong><span>あと'+n.left+'回（'+esc(ymText(n.left))+'）</span></div><div><small>次回の返済</small><strong>'+esc(n.next?mm(n.next.payment):'—')+'</strong><span>'+(n.next?esc(short(n.next.date))+' ・うち利息 '+esc(mm(n.next.interest)):'完済済み')+'</span></div><div><small>これから払う利息</small><strong>'+esc(mm(n.leftInterest))+'</strong><span>年'+esc(rateText(L.rate))+' ・'+(L.method==='annuity'?'元利均等':'元金均等')+'</span></div><div><small>これから払う総額</small><strong>'+esc(mm(n.balance+n.leftInterest))+'</strong><span>元金 + 利息</span></div></div>'+
+ loanChart([{pts:balPts(L,n.s),cls:'ln-base',label:'残高'}])+
+ (item!=null&&n.next&&item!==n.next.payment?'<p class="fr-tip">'+icon('info')+'<span>引き落とし予定（'+esc(C.defs(state).find(d=>d.id===L.itemId)?.name||'')+'）の今月の金額は '+esc(mm(item))+' で、計算上の返済額 '+esc(mm(n.next.payment))+' と違います。</span></p>':'')+
+ (n.stale?'<p class="tiny">確認日（'+esc(dateDisplay(L.asOf))+'）以降の返済 '+n.paidCount+'回分を差し引いた見込みです。明細と違うときは残高を更新してください。</p>':'')+
+ btn('loanSim',icon('chart')+' 繰上げ返済・金利のシミュレーション','primary full space-top','data-id="'+esc(id)+'"')+
+ '<details class="minor-details ln-table"><summary>返済予定表（今後'+Math.min(rows.length,24)+'回）</summary><div class="ln-tr ln-th"><span>返済日</span><span>返済額</span><span>うち利息</span><span>返済後の残高</span></div>'+rows.slice(0,24).map(x=>'<div class="ln-tr"><span>'+esc(x.date.slice(2,4)+'/'+short(x.date))+'</span><span>'+esc(mm(x.payment))+'</span><span>'+esc(mm(x.interest))+'</span><span>'+esc(mm(x.balance))+'</span></div>').join('')+'</details>')+
+ (L.note?'<p class="tiny">'+esc(L.note)+'</p>':'')+
+ '<p class="tiny">利息は「残高 × 年利 ÷ 12」（1円未満切り捨て）で計算しています。休日の扱いや端数処理、手数料などにより、借入先の金額と少し違うことがあります。</p>'+
+ '<div class="actions">'+btn('loanEdit','残高・条件を更新','ghost','data-id="'+esc(id)+'"')+btn('loans','一覧へ','ghost')+'</div>','ローンの詳細');
+}
+
+/* ---------- シミュレーター ---------- */
+function loanSimSheet(id){
+ const L=loans().find(x=>x.id===id);if(!L)return;loanSim=loanSim&&loanSim.id===id?loanSim:{id,prepay:'',at:'0',mode:'short',rate:'',payment:''};
+ const fromNow=loanNow(L);
+ showSheet('<div class="sheet-heading"><h2>シミュレーション</h2>'+btn('loanDetail',icon('close'),'icon-btn','aria-label="詳細に戻る" data-id="'+esc(id)+'"')+'</div>'+
+ '<p class="rb-lead">'+esc(L.name)+'の今の条件と比べます。入力した項目だけを変えて計算します。</p>'+
+ '<form id="simForm" data-id="'+esc(id)+'" novalidate class="cf-form">'+
+ '<div class="sim-block"><h3>繰上げ返済</h3><div class="config-grid"><label>金額（円）<input id="sm_prepay" name="sm_prepay" type="number" inputmode="numeric" min="0" step="1" placeholder="例 1000000" value="'+esc(loanSim.prepay)+'"></label><label>時期'+select('sm_at',[['0','次回の返済前'],['6','半年後'],['12','1年後'],['24','2年後'],['36','3年後'],['60','5年後'],['120','10年後']].filter(x=>Number(x[0])<Math.max(1,fromNow.left)),loanSim.at)+'</label></div>'+
+ '<div class="cf-quick">'+[300000,500000,1000000].map(v=>btn('simQuick','+'+(v/10000)+'万円','','data-v="'+v+'"')).join('')+btn('simQuick','クリア','clr','data-v="0"')+'</div>'+
+ '<div class="segmented space-top">'+btn('simMode','期間短縮型',loanSim.mode==='short'?'selected':'','data-m="short"')+btn('simMode','返済額軽減型',loanSim.mode==='reduce'?'selected':'','data-m="reduce"')+'</div><p class="tiny" id="sm_modeHelp"></p></div>'+
+ '<div class="sim-block"><h3>金利・返済額の変更</h3><div class="config-grid"><label>変更後の年利（%）<input id="sm_rate" name="sm_rate" type="text" inputmode="decimal" placeholder="今 '+esc(rateText(L.rate))+'" value="'+esc(loanSim.rate)+'"></label>'+(L.method==='annuity'?'<label>毎月の返済額（円）<input id="sm_payment" name="sm_payment" type="number" inputmode="numeric" min="1" step="1" placeholder="今 '+esc(mm(fromNow.s.regular))+'" value="'+esc(loanSim.payment)+'"></label>':'<span></span>')+'</div><p class="tiny">金利は次回の返済から変わるものとして計算します。返済額を空欄にすると、残りの回数で返済額を計算し直します。</p></div>'+
+ '<div id="simResult" aria-live="polite"></div></form>'+
+ '<p class="tiny">計算は目安です。繰上げ返済の手数料、最低金額、金利見直しのルール（5年ルールなど）は借入先によって違うため、実際に手続きする前に借入先で確認してください。</p>'+
+ '<div class="actions">'+btn('loanDetail','詳細に戻る','ghost','data-id="'+esc(id)+'"')+'</div>','ローンのシミュレーション');
+ simUpdate();
+}
+function simRead(){const f=$('#simForm');if(!f)return;const e=f.elements;loanSim.prepay=e.sm_prepay.value;loanSim.at=e.sm_at.value;loanSim.rate=e.sm_rate.value;loanSim.payment=e.sm_payment?e.sm_payment.value:''}
+function simUpdate(){
+ const f=$('#simForm');if(!f)return;simRead();const L=loans().find(x=>x.id===f.dataset.id),out=$('#simResult');
+ $('#sm_modeHelp').textContent=loanSim.mode==='short'?'毎月の返済額はそのままで、返済期間を短くします。':'返済期間はそのままで、毎月の返済額を少なくします。';
+ try{
+  const cur=loanNow(L),base={...L,balance:cur.balance,asOf:today(),count:L.count?Math.max(1,L.count-cur.paidCount):null};
+  const o={};const pre=loanSim.prepay===''?0:numberInput(loanSim.prepay);
+  if(pre){if(pre>=cur.balance)o.prepay=cur.balance;else o.prepay=pre;o.prepayAt=Number(loanSim.at);o.mode=loanSim.mode}
+  if(loanSim.rate!=='')o.rate=parseRate(loanSim.rate);
+  if(loanSim.payment!=='')o.payment=numberInput(loanSim.payment,{positive:true});
+  const a=loanSchedule(base),b=loanSchedule(base,o);
+  if(a.error)throw Error(a.error);
+  if(!Object.keys(o).length){out.innerHTML='<div class="sim-empty">繰上げ返済の金額、または変更後の年利・返済額を入れると結果が出ます。</div>';return}
+  if(b.error)throw Error(b.error);
+  const di=a.interest-b.interest,dm=a.months-b.months,payAfter=o.prepay&&loanSim.mode==='reduce'?(b.rows[(o.prepayAt||0)]?.payment||0):b.regular;
+  const total=(s)=>s.paid+s.prepaid;
+  const end=d=>d?d.slice(0,4)+'年'+Number(d.slice(5,7))+'月':'—';
+  out.innerHTML='<div class="sim-hero '+(di>=0?'good':'bad')+'"><small>利息の合計</small><strong>'+(di>=0?esc(mm(di))+' 減る':esc(mm(-di))+' 増える')+'</strong><span>'+(dm>0?'返済期間が '+esc(ymText(dm))+' 短くなる':dm<0?'返済期間が '+esc(ymText(-dm))+' 長くなる':'返済期間は変わらない')+'</span></div>'+
+  '<div class="sim-compare"><div class="sim-h"><span></span><span>今のまま</span><span>変更後</span></div>'+
+  [['毎月の返済額',mm(a.regular),mm(payAfter)],['完済予定',end(a.end),end(b.end)],['残りの回数',a.months+'回',b.months+'回'],['利息の合計',mm(a.interest),mm(b.interest)],['支払う総額',mm(total(a)),mm(total(b))]].map(([l,x,y])=>'<div><span>'+l+'</span><span>'+esc(x)+'</span><b>'+esc(y)+'</b></div>').join('')+'</div>'+
+  (o.prepay?'<p class="tiny">繰上げ返済 '+esc(mm(b.prepaid))+'（'+esc(dateDisplay(b.prepayDate))+'の返済前）を含みます。'+(o.prepay===cur.balance?'残高をすべて返済する計算です。':'')+(di>0?'繰上げ返済1万円あたり、利息は約'+esc(mm(Math.round(di/(b.prepaid/10000))))+'減ります。':'')+'</p>':'')+
+  loanChart([{pts:balPts(base,a),cls:'ln-base',label:'今のまま'},{pts:[[0,base.balance],...b.rows.map((x,i)=>[i+1,x.balance])],cls:'ln-sim',label:'変更後'}]);
+ }catch(e){out.innerHTML='<div class="sim-empty negative">'+esc(e.message)+'</div>'}
+}
+
+/* ---------- 組み込み ---------- */
+const lnOldHomeSection=v8HomeSection;
+v8HomeSection=function(){
+ let h=lnOldHomeSection();if(!h)return h;
+ const list=loans(),sum=C.total(list.map(L=>loanNow(L).balance));
+ const row=btn('loans','<span class="q-kind">'+icon('home')+'</span><span class="q-row-main"><strong>ローン残高</strong><small>'+(list.length?esc(mm(sum))+' ・'+list.length+'件 ・シミュレーション':'残高・完済日・繰上げ返済を計算')+'</small></span>'+icon('right'),'q-account-row');
+ return h.replace('</section>',row+'</section>');
+};
+const lnOldAccounts=accounts;
+accounts=function(){
+ let h=lnOldAccounts();const list=loans();
+ const block='<div class="section-head"><h2>ローン</h2>'+btn('loans','管理'+icon('right'),'text-btn')+'</div><section class="card q-account-list">'+(list.length?list.map(L=>{const n=loanNow(L);return btn('loanDetail','<span class="q-account-name">'+icon(loanKind(L.kind)[2])+esc(L.name)+'</span><strong>'+esc(mm(n.balance))+'</strong>'+icon('right'),'q-account-row','data-id="'+esc(L.id)+'"')}).join(''):btn('loanEdit','<span class="q-account-name">'+icon('plus')+'ローンを登録</span>'+icon('right'),'q-account-row'))+'</section>';
+ const i=h.indexOf('<div class="section-head"><h2>口座に移しておくお金</h2>');
+ return i>=0?h.slice(0,i)+block+h.slice(i):h+block;
+};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-action]');if(!b)return;const a=b.dataset.action;
+ if(!['loans','loanEdit','loanDetail','loanSim','loanDelete','lnMethod','simMode','simQuick'].includes(a))return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(a==='loans')loansSheet();
+ if(a==='loanEdit')loanEditSheet(b.dataset.id||'');
+ if(a==='loanDetail')loanDetailSheet(b.dataset.id);
+ if(a==='loanSim'){loanSim=null;loanSimSheet(b.dataset.id)}
+ if(a==='lnMethod'){const f=$('#loanForm');f.elements.ln_method.value=b.dataset.m;f.querySelectorAll('[data-action=lnMethod]').forEach(x=>x.classList.toggle('selected',x===b));lnFormUpdate()}
+ if(a==='simMode'){loanSim.mode=b.dataset.m;$('#simForm').querySelectorAll('[data-action=simMode]').forEach(x=>x.classList.toggle('selected',x===b));simUpdate()}
+ if(a==='simQuick'){const el=$('#sm_prepay'),v=Number(b.dataset.v);el.value=v?String((Number(el.value)||0)+v):'';simUpdate()}
+ if(a==='loanDelete'){const id=b.dataset.id,old=loans().find(x=>x.id===id);confirmBox('ローンを削除','「'+(old?.name||'')+'」の設定を削除します。引き落とし予定や口座の残高は変わりません。',()=>{if(commit(s=>{s.v8.loans=s.v8.loans.filter(x=>x.id!==id)})){render();toast('ローンを削除しました。',()=>{if(old&&commit(s=>{s.v8.loans.push(old)}))render()})}},'削除する')}
+},true);
+document.addEventListener('submit',e=>{if(e.target.id==='loanForm'){e.preventDefault();e.stopImmediatePropagation();loanSave(e.target)}if(e.target.id==='simForm'){e.preventDefault();e.stopImmediatePropagation()}},true);
+document.addEventListener('input',e=>{if(e.target.closest('#loanForm'))lnFormUpdate();if(e.target.closest('#simForm'))simUpdate()},true);
+document.addEventListener('change',e=>{if(e.target.closest('#loanForm')){syncDateLabels();lnFormUpdate()}if(e.target.closest('#simForm'))simUpdate()},true);
+
 window.Kakei={
  receiveImport,getState:()=>clone(state),validate:C.validate,exportString,totals:(m=state.selectedMonth)=>C.monthly(state,m),
  back(){if($('.overlay'))closeModal();else if(configOpen||tab==='entry')navigate(configOpen?'settings':entryOrigin);else if(tab!=='home')navigate('home');else if(nativeMode)nativeAction('exit')},
