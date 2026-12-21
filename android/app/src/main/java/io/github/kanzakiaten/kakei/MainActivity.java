@@ -5,6 +5,7 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.MediaStore;
 import android.util.Base64;
 import android.view.View;
 import android.webkit.JavascriptInterface;
@@ -17,9 +18,11 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
 
+import androidx.core.content.FileProvider;
 import androidx.webkit.WebViewCompat;
 import androidx.webkit.WebViewFeature;
 
+import java.io.File;
 import java.io.OutputStream;
 import java.util.Collections;
 
@@ -34,6 +37,8 @@ public class MainActivity extends Activity {
 
     private WebView web;
     private ValueCallback<Uri[]> fileCallback;
+    /** カメラで撮った写真の保存先（アプリのキャッシュ内）。レシート読み取りで使う。 */
+    private Uri cameraUri;
     private byte[] pendingBytes;
     private long lastBack;
 
@@ -96,12 +101,25 @@ public class MainActivity extends Activity {
             public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
                 if (fileCallback != null) fileCallback.onReceiveValue(null);
                 fileCallback = callback;
-                Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-                i.addCategory(Intent.CATEGORY_OPENABLE);
-                i.setType("*/*");
+                cameraUri = null;
+                boolean image = false;
+                String[] types = params.getAcceptTypes();
+                if (types != null) for (String t : types) if (t != null && t.startsWith("image/")) image = true;
+                // 「カメラで撮る」はカメラを直接開き、それ以外はファイルを選ぶ
+                Intent i = image && params.isCaptureEnabled() ? cameraIntent() : null;
+                if (i == null) i = openIntent(image ? "image/*" : "*/*");
                 try {
                     startActivityForResult(i, REQ_FILE);
-                } catch (ActivityNotFoundException e) {
+                } catch (ActivityNotFoundException | SecurityException e) {
+                    if (cameraUri != null) {
+                        cameraUri = null;
+                        try {
+                            startActivityForResult(openIntent("image/*"), REQ_FILE);
+                            return true;
+                        } catch (ActivityNotFoundException e2) {
+                            // fall through
+                        }
+                    }
                     fileCallback = null;
                     return false;
                 }
@@ -111,6 +129,31 @@ public class MainActivity extends Activity {
 
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
         else web.loadUrl(START);
+    }
+
+    private Intent openIntent(String type) {
+        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        i.addCategory(Intent.CATEGORY_OPENABLE);
+        i.setType(type);
+        return i;
+    }
+
+    /** 撮った写真をアプリのキャッシュに書いてもらうカメラの呼び出し。写真は読み取り後に次の撮影で上書きする。 */
+    private Intent cameraIntent() {
+        try {
+            File dir = new File(getCacheDir(), "receipts");
+            if (!dir.isDirectory() && !dir.mkdirs()) return null;
+            File f = new File(dir, "receipt.jpg");
+            if (f.exists() && !f.delete()) return null;
+            cameraUri = FileProvider.getUriForFile(this, getPackageName() + ".files", f);
+            Intent i = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
+            i.putExtra(MediaStore.EXTRA_OUTPUT, cameraUri);
+            i.addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            return i;
+        } catch (Exception e) {
+            cameraUri = null;
+            return null;
+        }
     }
 
     private void showOffline() {
@@ -158,10 +201,15 @@ public class MainActivity extends Activity {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == REQ_FILE) {
             if (fileCallback != null) {
-                Uri u = resultCode == RESULT_OK && data != null ? data.getData() : null;
+                Uri u = null;
+                if (resultCode == RESULT_OK) {
+                    if (data != null && data.getData() != null) u = data.getData();
+                    else if (cameraUri != null) u = cameraUri;
+                }
                 fileCallback.onReceiveValue(u != null ? new Uri[]{u} : null);
                 fileCallback = null;
             }
+            cameraUri = null;
         } else if (requestCode == REQ_SAVE) {
             byte[] bytes = pendingBytes;
             pendingBytes = null;

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3f4fa"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="家計ポケット"><meta name="format-detection" content="telephone=no"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; frame-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src https://yvvnhlxohpoohucnbfqa.supabase.co https://script.google.com https://script.googleusercontent.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'"><title>家計ポケット 7.14.0</title><style>:root{--bg:#f6f7fb;--surface:#fff;--ink:#20283b;--muted:#6e778a;--subtle:#8791a4;--accent:#365de7;--accent-soft:#edf1ff;--line:#e8ebf2;--input:#f6f8fc;--green:#197c64;--green-soft:#eaf5ef;--red:#ba3f50;--red-soft:#fff0f2;--hero:#17233b;--shadow:0 6px 24px rgba(24,38,72,.04);--nav-h:78px;color-scheme:light}
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3f4fa"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="家計ポケット"><meta name="format-detection" content="telephone=no"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; frame-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src https://yvvnhlxohpoohucnbfqa.supabase.co https://script.google.com https://script.googleusercontent.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'"><title>家計ポケット 7.15.0</title><style>:root{--bg:#f6f7fb;--surface:#fff;--ink:#20283b;--muted:#6e778a;--subtle:#8791a4;--accent:#365de7;--accent-soft:#edf1ff;--line:#e8ebf2;--input:#f6f8fc;--green:#197c64;--green-soft:#eaf5ef;--red:#ba3f50;--red-soft:#fff0f2;--hero:#17233b;--shadow:0 6px 24px rgba(24,38,72,.04);--nav-h:78px;color-scheme:light}
 :root[data-theme=dark]{--bg:#11151f;--surface:#1b2231;--ink:#f1f3fa;--muted:#a6afc2;--subtle:#9aa7bc;--accent:#8da7ff;--accent-soft:#293553;--line:#313b50;--input:#222c3e;--green:#8bdfbe;--green-soft:#203f38;--red:#ffacb9;--red-soft:#422a36;--hero:#233453;--shadow:none;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;color:var(--ink);background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,'Noto Sans JP','Segoe UI',sans-serif;font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;font-weight:400;overflow-wrap:anywhere}body.large{font-size:16px}button,input,select,textarea{font:inherit;color:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{border:0;background:transparent;cursor:pointer;border-radius:12px;min-height:48px;padding:10px 14px;font-weight:600;touch-action:manipulation}button:disabled{opacity:.42;cursor:default}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}h1,h2,h3,p{margin:0}h1{font-size:24px;letter-spacing:-.04em;font-weight:750;line-height:1.35}h2{font-size:16px;font-weight:700;letter-spacing:-.025em}h3{font-size:14px;font-weight:650}.app-header{max-width:560px;margin:auto;padding:20px 22px 10px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:750;letter-spacing:.01em}.brand-symbol{width:30px;height:32px;display:grid;place-items:center;background:var(--accent);color:white;border-radius:10px}.brand-symbol svg{width:20px;height:20px}.header-actions{display:flex;gap:2px}.icon-btn{width:48px;min-width:48px;height:48px;padding:12px;display:inline-grid;place-items:center;color:var(--muted)}.icon-btn svg{width:21px;height:21px}.monthbar{max-width:560px;margin:auto;padding:0 22px 14px;display:flex;align-items:center;gap:6px}.monthbar .month-heading{font-size:22px;font-weight:750;letter-spacing:-.05em;flex:1}.month-pill{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);font-size:12px;letter-spacing:.01em;min-height:42px;padding:7px 12px;border-radius:14px}.month-pill svg{width:14px;height:14px}.monthbar .icon-btn{width:36px;min-width:36px;padding:8px}.monthbar .month-controls{display:flex;align-items:center;margin-right:-10px}.month-compact{font-size:14px;flex:1;color:var(--muted);font-weight:550}main{max-width:560px;margin:auto;padding:0 20px calc(102px + env(safe-area-inset-bottom));min-height:70vh}.app-header.entry-header{padding-bottom:8px}.entry-header .brand{font-size:17px;gap:0}.entry-header .header-actions{font-size:11px;color:var(--muted)}body.writing .monthbar,body.writing .nav{display:none}body.writing main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}.section-title{margin:7px 0 21px}.sub,.tiny,.note{color:var(--muted)}.sub{font-size:12px;margin-top:6px}.tiny{font-size:11px;line-height:1.6}.note{font-size:12px;line-height:1.8;margin:15px 2px}.positive{color:var(--green)}.negative{color:var(--red)}.muted{color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:.06em;color:var(--muted)}.spacer{flex:1}.num{font-variant-numeric:tabular-nums;letter-spacing:-.03em}.balance-card{background:var(--hero);color:#fff;border-radius:22px;padding:22px 22px 19px;position:relative;overflow:hidden;box-shadow:0 12px 32px rgba(20,32,56,.12)}.balance-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.balance-label{font-size:12px;color:#dce4f4;font-weight:500;letter-spacing:.035em}.balance-top .icon-btn{margin:-12px -12px -12px 0;color:#cad5eb}.balance-top svg{width:19px;height:19px}.balance-value{font-size:clamp(34px,11.4vw,51px);font-weight:650;letter-spacing:-.05em;line-height:1.25;margin-top:7px;font-variant-numeric:tabular-nums;white-space:nowrap}.balance-value .currency{font-size:.49em;font-weight:500;margin-right:5px;vertical-align:.1em}.balance-value.is-negative{color:#ffc6cf}.balance-caption{font-size:10px;color:#bac8de;margin-top:6px}.balance-metrics{display:grid;grid-template-columns:1fr 1fr;margin-top:21px;padding-top:14px;border-top:1px solid #ffffff21;gap:14px}.balance-metrics>div{min-width:0}.balance-metrics small{display:flex;align-items:center;gap:5px;color:#c2cce0;font-size:10px}.balance-metrics strong{font-size:17px;letter-spacing:-.025em;font-weight:600;display:block;margin-top:2px;white-space:nowrap}.metric-dot{width:4px;height:4px;border-radius:50%;background:#a6b9ff;display:inline-block}.metric-dot.out{background:#c4cfdf}.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:23px 0 11px}.section-head .text-btn{margin:-8px -8px -8px 0}.section-head h2{font-size:15px}.text-btn{color:var(--accent);font-size:12px;min-height:44px;padding:9px 8px;display:inline-flex;align-items:center;justify-content:center;gap:5px}.text-btn svg{width:15px;height:15px}.transfer-card{display:flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;margin:13px 0 0;padding:13px 15px;gap:11px;box-shadow:var(--shadow)}.transfer-icon{display:grid;place-items:center;width:40px;height:45px;background:var(--accent-soft);color:var(--accent);border-radius:12px;flex-shrink:0}.transfer-icon svg{width:24px;height:24px}.transfer-main{flex:1;min-width:0}.transfer-main h3{color:var(--muted);font-size:11px;font-weight:500}.transfer-value{font-size:23px;font-weight:650;letter-spacing:-.04em;line-height:1.3;font-variant-numeric:tabular-nums;margin-top:3px}.transfer-unit{font-size:10px;color:var(--muted);margin-top:2px}.transfer-action{padding:4px;min-width:58px;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--muted);font-size:10px;font-weight:500}.check-ring{width:29px;height:29px;border:1.5px solid #c7cede;border-radius:50%;display:grid;place-items:center}.check-ring svg{width:16px;height:16px}.transfer-action.checked{color:var(--green)}.transfer-action.checked .check-ring{background:var(--green-soft);border-color:var(--green);color:var(--green)}.home-action{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}.primary{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;background:var(--accent);color:#fff;font-size:14px;min-height:52px;border-radius:14px;box-shadow:0 5px 12px rgba(54,93,231,.12)}:root[data-theme=dark] .primary{color:#111b37}.primary svg{width:20px;height:20px}.primary .arrow{margin-left:auto;width:16px}.home-action .primary{justify-content:flex-start;padding-left:18px}.secondary{background:var(--accent-soft);color:var(--accent)}.ghost{background:var(--surface);border:1px solid var(--line);color:var(--ink)}.danger{background:var(--red-soft);color:var(--red)}.actions{display:flex;gap:10px;align-items:stretch}.actions>button{flex:1;min-width:0}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:13px;box-shadow:var(--shadow)}.card.flush{padding:0;overflow:hidden}.quick-list{display:flex;gap:8px;overflow-x:auto;margin:13px 0 0;scrollbar-width:none}.quick-list::-webkit-scrollbar{display:none}.quick-pill{white-space:nowrap;background:var(--surface);border:1px solid var(--line);min-height:42px;padding:8px 13px;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:500;border-radius:11px;flex-shrink:0}.quick-pill svg{width:16px;height:16px;color:var(--accent)}.record-row{display:flex;align-items:center;gap:11px;width:100%;padding:14px 15px;min-height:77px;text-align:left;border-radius:0;font-weight:400}.record-row+.record-row{border-top:1px solid var(--line)}.category-icon{background:var(--input);color:var(--muted);width:37px;height:40px;border-radius:12px;display:grid;place-items:center;flex-shrink:0}.category-icon svg{width:20px;height:20px}.category-icon.refund{background:var(--green-soft);color:var(--green)}.record-info{flex:1;min-width:0}.record-title{font-size:13px;font-weight:600;display:block;line-height:1.45;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}.record-meta{font-size:10px;color:var(--muted);display:block;margin-top:3px}.record-money{font-size:15px;font-weight:650;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.02em}.record-money small{font-size:10px;display:block;color:var(--muted);font-weight:400;letter-spacing:0}.record-money.incoming{color:var(--green)}.home-foot{display:flex;justify-content:center;margin-top:14px}.info-foot{text-align:center;font-size:10px;color:var(--muted);margin:18px 0 0}.list-empty{padding:32px 19px;text-align:center;color:var(--muted);font-size:12px}.list-empty strong{display:block;color:var(--ink);font-size:14px;font-weight:600;margin-bottom:6px}.empty-symbol{width:52px;height:52px;background:var(--input);color:var(--subtle);border-radius:18px;display:grid;place-items:center;margin:0 auto 13px}.empty-symbol svg{width:25px;height:25px}.notice{padding:13px 15px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:12px;margin-bottom:14px}.notice button{margin-top:7px;padding:5px 0;min-height:36px}.privacy-mask{letter-spacing:3px}.nav{position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--line);z-index:20;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -3px 22px rgba(23,35,59,.025)}.nav-inner{max-width:560px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;height:var(--nav-h);padding:6px 10px 5px;align-items:center}.nav button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:7px 1px 2px;min-width:0;min-height:58px;border-radius:12px;color:var(--muted);font-size:10px;font-weight:500;position:relative}.nav button svg{width:21px;height:21px}.nav button.active{color:var(--accent);font-weight:750}.nav button.active:after{content:'';height:3px;width:3px;border-radius:50%;background:var(--accent);position:absolute;bottom:-1px}.nav .add-nav{padding-top:0;color:var(--accent)}.add-disc{width:44px;height:40px;border-radius:14px;background:var(--accent);color:#fff;display:grid;place-items:center;box-shadow:0 4px 12px rgba(54,93,231,.2)}.add-disc svg{width:25px!important;height:25px!important;stroke-width:2}.nav .add-nav span:last-child{margin-top:0}.pair{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 0}.pair+.pair{border-top:1px solid var(--line)}.pair .label{font-size:13px;min-width:0}.pair small{display:block;font-size:10px;color:var(--muted);margin-top:2px}.pair .value{text-align:right;font-size:17px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.pair.total{font-weight:700;padding-top:16px}.pair.total .value{color:var(--accent)}.segmented{padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--surface);display:flex;gap:3px}.segmented button{flex:1;min-height:42px;font-size:12px;color:var(--muted);padding:8px;border-radius:10px}.segmented button.selected{background:var(--ink);color:var(--surface)}.amount-stage{padding:21px 10px 15px;text-align:center}.amount-stage>label{display:block;color:var(--muted);font-size:11px;letter-spacing:.06em}.amount-input{display:flex;align-items:center;justify-content:center;gap:7px;margin:6px auto 0;max-width:100%}.amount-input span{font-size:26px;color:var(--subtle);line-height:1}.amount-input input{min-width:0;width:260px;max-width:calc(100% - 40px);padding:0;border:0;border-radius:0;background:transparent;text-align:center;font-size:clamp(37px,12vw,52px);line-height:1.3;font-weight:650;letter-spacing:-.035em;appearance:textfield;font-variant-numeric:tabular-nums;min-height:68px}.amount-input input::-webkit-inner-spin-button,.amount-input input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.amount-input input::placeholder{color:#bac2d0}.amount-input input:focus{outline:0}.amount-input:focus-within{border-bottom:2px solid var(--accent)}.amount-hint{font-size:10px;color:var(--muted);min-height:19px}.entry-card{padding:3px 16px;margin-top:8px}.field{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:center;min-height:62px;border-bottom:1px solid var(--line);padding:8px 0}.field:last-child{border-bottom:0}.field>label{font-size:12px;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:6px}.field>label svg{width:15px;height:15px}.control{min-width:0}.control input,.control select,.control textarea,input[type=month]{width:100%;min-width:0;max-width:100%;min-height:44px;border:1px solid transparent;background:transparent;padding:8px 0;border-radius:8px;font-size:14px;font-weight:500;color:var(--ink)}.control input:focus,.control select:focus,.control textarea:focus{border-color:var(--accent);padding-left:8px;background:var(--input)}.control input::placeholder,.control textarea::placeholder{color:var(--subtle);font-weight:400}.control input[type=date]{font-size:13px;appearance:none;-webkit-appearance:none;min-width:0}.control textarea{resize:vertical;min-height:60px}.field-choose{display:flex;justify-content:space-between;align-items:center;gap:5px;width:100%;padding:6px 0;text-align:left;font-size:13px}.field-choose svg:last-child{width:15px;height:15px;color:var(--subtle)}.field-choose .inline-cat{display:flex;align-items:center;gap:7px}.field-choose .inline-cat svg{color:var(--accent);width:18px;height:18px}.date-pills{display:flex;gap:6px;padding:2px 0 6px}.date-pills button{min-height:34px;padding:3px 12px;font-size:10px;border-radius:8px;background:var(--input);color:var(--muted)}.date-pills button.is-today{color:var(--accent);background:var(--accent-soft)}.entry-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.mini-field{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:11px 13px 7px;min-width:0}.mini-field label{font-size:10px;color:var(--muted);display:block}.mini-field select{width:100%;border:0;background:transparent;font-size:13px;font-weight:550;min-height:40px;padding:4px 0}.switch-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;padding:14px 0;cursor:pointer;font-size:12px;font-weight:600}.switch-row small{display:block;font-size:10px;color:var(--muted);font-weight:400;margin-top:3px;line-height:1.6}.switch{position:relative;display:inline-flex;align-items:center;flex-shrink:0;width:46px;min-height:44px}.switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:1;cursor:pointer}.switch>span{width:44px;height:26px;border-radius:20px;background:#dce1eb;position:relative;transition:background .15s}.switch>span:after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;background:#fff;border-radius:50%;box-shadow:0 1px 3px #0002;transition:transform .15s}.switch input:checked+span{background:var(--accent)}.switch input:checked+span:after{transform:translateX(18px)}.switch input:focus-visible+span{outline:3px solid var(--accent);outline-offset:3px}.record-switch{padding:0 15px;margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px}.entry-note{margin-top:11px}.entry-note summary{font-size:12px;color:var(--muted);cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;padding:10px 4px;list-style:none}.entry-note summary::-webkit-details-marker{display:none}.entry-note summary svg{width:16px;height:16px}.entry-note .field{border:0;background:var(--surface);padding:9px 14px;border-radius:12px}.entry-note .field>label{font-size:11px}.preview-balance{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 3px;font-size:11px;color:var(--muted)}.preview-balance strong{color:var(--ink);font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}.preview-balance strong.negative{color:var(--red)}.form-error{color:var(--red);font-size:12px;min-height:0;margin:4px 0}.form-error:not(:empty){padding:12px;background:var(--red-soft);border-radius:12px}.form-actions{position:fixed;bottom:0;left:0;right:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;background:var(--surface);border-top:1px solid var(--line);z-index:30;max-width:560px;margin:auto}.form-actions .primary{flex:1;min-width:0}.form-actions .ghost{width:112px;flex-shrink:0;font-size:11px}.form-actions .ghost svg{width:16px;height:16px}.entry-tools{display:flex;justify-content:space-between;gap:8px;margin:0}.entry-tools button{font-size:11px}.suggestions{display:flex;gap:6px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}.suggestions button{font-size:10px;white-space:nowrap;background:var(--input);border:1px solid var(--line);min-height:36px;padding:6px 10px;border-radius:9px}.search-field{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0 14px;margin-bottom:14px}.search-field svg{width:19px;height:19px;color:var(--subtle)}.search-field input{width:100%;min-width:0;min-height:50px;font-size:13px;background:transparent;border:0;outline:0}.filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:3px;margin:9px 0 10px}.filters button{min-height:40px;white-space:nowrap;padding:8px 13px;border-radius:10px;color:var(--muted);background:transparent;font-size:12px;font-weight:500}.filters button.active{background:var(--accent-soft);color:var(--accent);font-weight:650}.history-stat{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);padding:5px 1px 1px}.day-label{display:flex;align-items:center;justify-content:space-between;font-size:11px;font-weight:550;color:var(--muted);margin:22px 2px 8px}.day-label span{font-size:11px;font-weight:500}.hist-group{margin-top:0}.summary-metrics{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:14px}.stat-card{padding:17px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.stat-card small{font-size:10px;color:var(--muted)}.stat-card strong{display:block;font-size:23px;font-weight:650;margin-top:7px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.bar-row{display:grid;grid-template-columns:1fr auto;gap:8px 15px;margin:16px 0 22px}.bar-row:first-child{margin-top:0}.bar-row:last-child{margin-bottom:0}.bar-row .bar-label{font-size:12px;display:flex;align-items:center;gap:8px}.bar-label svg{width:17px;height:17px;color:var(--muted)}.bar-amount{font-size:14px;font-weight:600;letter-spacing:-.015em}.bar-track{height:5px;background:var(--input);border-radius:8px;grid-column:1 / -1;overflow:hidden}.bar-track>span{height:100%;display:block;background:var(--accent);border-radius:8px;min-width:0;transition:width .2s}.bar-track.incoming>span{background:var(--green)}.summary-total{border-top:1px solid var(--line);margin-top:19px;padding-top:15px;display:flex;justify-content:space-between;align-items:center;font-size:12px}.summary-total strong{font-size:16px}.setting-group-label{font-size:11px;font-weight:550;color:var(--muted);margin:24px 3px 8px}.setting-menu{display:flex;align-items:center;gap:12px;text-align:left;width:100%;padding:16px;min-height:78px;border-radius:0;font-weight:500}.setting-menu+.setting-menu{border-top:1px solid var(--line)}.menu-icon{width:35px;height:38px;display:grid;place-items:center;background:var(--input);color:var(--accent);border-radius:11px;flex-shrink:0}.menu-icon svg{width:19px;height:19px}.setting-menu>span:not(.menu-icon){flex:1;min-width:0}.setting-menu .title{font-size:13px;display:block;font-weight:600}.setting-menu small{font-size:10px;color:var(--muted);display:block;margin-top:3px}.setting-menu .chev{width:16px;height:16px;color:var(--subtle)}.settings-fields{padding:3px 16px}.settings-fields .field{grid-template-columns:110px minmax(0,1fr)}.settings-fields .switch-row{min-height:65px}.theme-switch{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;background:var(--input);padding:4px;border-radius:12px;margin:11px 0 2px}.theme-switch button{min-height:42px;font-size:11px;padding:7px 3px;color:var(--muted)}.theme-switch .selected{background:var(--surface);color:var(--accent);box-shadow:0 2px 6px #1520390a}.theme-switch svg{width:17px;height:17px;display:block;margin:0 auto 3px}.app-about{text-align:center;color:var(--muted);font-size:11px;margin-top:26px}.app-about strong{color:var(--ink);font-weight:600;font-size:12px}.config-block{border:1px solid var(--line);background:var(--surface);border-radius:16px;margin-top:13px;overflow:hidden}.config-block summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:65px;padding:13px 16px;cursor:pointer;list-style:none;font-weight:600;font-size:13px}.config-block summary::-webkit-details-marker{display:none}.config-block summary .group-name{display:flex;align-items:center;gap:8px}.config-block summary svg{width:19px;height:19px;color:var(--accent)}.config-block summary small{font-size:12px;color:var(--muted);font-weight:500}.config-block .config-inner{padding:0 16px 6px}.config-inner .field{grid-template-columns:minmax(0,1fr) 130px;gap:12px;min-height:58px}.config-inner input{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.config-inner .field>label{font-size:12px;color:var(--ink)}.config-total{display:flex;justify-content:space-between;padding:13px 2px;font-size:12px;color:var(--muted)}.config-total strong{font-size:17px;color:var(--ink)}.config-info{border-left:2px solid var(--accent);padding:2px 12px;font-size:11px;color:var(--muted);margin:20px 0;line-height:1.9}.overlay{position:fixed;inset:0;z-index:100;background:rgba(13,22,41,.46);display:flex;align-items:flex-end;justify-content:center;padding-top:30px;backdrop-filter:blur(3px)}.dialog{background:var(--surface);border-radius:24px 24px 0 0;padding:16px 24px calc(25px + env(safe-area-inset-bottom));width:100%;max-width:560px;max-height:92dvh;overflow-y:auto;box-shadow:0 -10px 60px #0d162921;animation:sheetIn .18s ease}.sheet-handle{width:35px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 20px}.dialog h2{font-size:20px}.dialog p{font-size:13px;color:var(--muted);margin:13px 0 22px;white-space:pre-wrap;line-height:1.85}.dialog .actions{margin-top:18px}.dialog input[type=month]{border:1px solid var(--line);background:var(--input);padding:14px;font-size:18px}.sheet-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.sheet-heading .icon-btn{margin:-12px -10px 0 0}.category-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.category-choice{display:flex;align-items:center;gap:9px;text-align:left;padding:13px 12px;background:var(--input);min-height:58px;border:1px solid transparent;font-size:12px;font-weight:500}.category-choice svg{color:var(--muted);width:20px;height:20px}.category-choice.selected{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}.category-choice.selected svg{color:var(--accent)}.sheet-note{font-size:11px;color:var(--muted);margin-top:10px}.toast{position:fixed;left:20px;right:20px;bottom:calc(91px + env(safe-area-inset-bottom));max-width:520px;margin:auto;z-index:160;background:#202a40;color:#fff;border-radius:14px;box-shadow:0 8px 30px #0002;display:none;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;font-size:12px;line-height:1.6}.toast.show{display:flex;animation:fadeIn .15s ease}.toast button{color:#bed0ff;min-height:36px;font-size:12px;white-space:nowrap;padding:4px 8px}.welcome{padding:24px 4px}.welcome-symbol{width:64px;height:68px;border-radius:22px;color:var(--accent);background:var(--accent-soft);display:grid;place-items:center;margin:10px 0 27px}.welcome-symbol svg{width:35px;height:35px}.welcome h1{font-size:32px;letter-spacing:-.055em;line-height:1.6;white-space:pre-line}.welcome>p{font-size:13px;color:var(--muted);line-height:1.9;margin:15px 0 26px}.welcome .primary{margin-top:16px}.welcome .ghost{width:100%;margin-top:10px}.welcome-demo{border:1px solid var(--line);background:var(--surface);border-radius:18px;padding:20px;margin:24px 0}.welcome-demo small{color:var(--muted);font-size:11px}.welcome-demo strong{font-size:35px;letter-spacing:-.05em;display:block;margin:5px 0}.welcome-demo .demo-bottom{font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}.more-help{font-size:12px;color:var(--muted);line-height:1.9}.more-help summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:550;color:var(--ink)}.more-help p{margin:8px 0}.kbd{font-size:11px;color:var(--muted)}.favorite-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:10px}.favorite-row+.favorite-row{border-top:1px solid var(--line)}.favorite-row>button:first-child{flex:1;text-align:left;font-size:12px;min-width:0}.favorite-row small{display:block;font-size:10px;color:var(--muted)}.preline{white-space:pre-line}
 @keyframes sheetIn{from{transform:translateY(24px);opacity:.6}to{transform:translateY(0);opacity:1}}@keyframes fadeIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
@@ -2888,7 +2888,7 @@ const cfDraftKey=kind=>KEY+'.entryflow.'+kind;
 function cfDraftSave(){if(!cashFlow||cashFlow.context.eventId||cashFlow.context.itemId)return;try{localStorage.setItem(cfDraftKey(cashFlow.d.kind),JSON.stringify(cashFlow.d))}catch(e){}}
 function cfRead(){const f=$('#cashForm');if(!f||!cashFlow)return;const fd=Object.fromEntries(new FormData(f)),d=cashFlow.d;for(const key of ['description','amount','date','accountId','status','actualDate','note','frequency','months','holiday','ruleDay'])if(fd['cf_'+key]!=null)d[key]=String(fd['cf_'+key]);if(f.elements.cf_enabled)d.enabled=f.elements.cf_enabled.checked;d.monthEnd=d.ruleDay==='end';}
 function cfActionPair(cls=''){return '<div class="cf-actions '+cls+'">'+btn('cfStart','<span class="cf-sign">'+icon('refund')+'</span><span><strong>'+FT.addIncome+'</strong><small>給与・返金など</small></span>','cf-action cf-income','data-kind="income"')+btn('cfStart','<span class="cf-sign">'+icon('card')+'</span><span><strong>'+FT.addExpense+'</strong><small>カード・家賃など</small></span>','cf-action cf-expense','data-kind="expense"')+'</div>'}
-function cfChoose(){showSheet('<div class="sheet-heading"><h2>何を登録しますか？</h2>'+btn('close',icon('close'),'icon-btn','aria-label="'+FT.close+'"')+'</div>'+cfActionPair('cf-choice')+btn('cfLegacy','<span class="cf-sign">'+icon('bag')+'</span><span><strong>日々の支出を記録</strong><small>買い物・外食・カード払いなど</small></span>'+icon('right','chev'),'cf-action cf-spend')+'<p class="tiny">給与や家賃など、定期的な予定も登録できます。</p><div class="cf-divider"></div>'+btn('cfTransfer',icon('move')+' 口座間でお金を移す','ghost full')+btn('cfManage',FT.manage,'text-btn full'),'登録方法');}
+function cfChoose(){showSheet('<div class="sheet-heading"><h2>何を登録しますか？</h2>'+btn('close',icon('close'),'icon-btn','aria-label="'+FT.close+'"')+'</div>'+cfActionPair('cf-choice')+btn('cfLegacy','<span class="cf-sign">'+icon('bag')+'</span><span><strong>日々の支出を記録</strong><small>買い物・外食・カード払いなど</small></span>'+icon('right','chev'),'cf-action cf-spend')+btn('rcStart','<span class="cf-sign">'+icon('camera')+'</span><span><strong>レシートを撮って記録</strong><small>金額・日付・お店を読み取ります</small></span>'+icon('right','chev'),'cf-action rc-entry')+'<p class="tiny">給与や家賃など、定期的な予定も登録できます。</p><div class="cf-divider"></div>'+btn('cfTransfer',icon('move')+' 口座間でお金を移す','ghost full')+btn('cfManage',FT.manage,'text-btn full'),'登録方法');}
 function cfOpen(kind,context={},preset=null){
  const go=()=>{
   if(cashFlow){cfRead();cfDraftSave()}else keepDraft();
@@ -4239,6 +4239,198 @@ window.Kakei.applyCloudData=function(raw){
  render();queueDeviceCalendar();return prepared;
 };
 
+// ===== 7.15 レシート読み取り：写真は端末の中だけで読み取り、保存・送信はしない =====
+icons.camera='<path d="M3.5 8.5A1.5 1.5 0 0 1 5 7h2.2l1.4-2h6.8l1.4 2H19a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z"/><circle cx="12" cy="12.5" r="3.5"/>';
+const RC_BASE='vendor/ocr/';
+let rcWorker=null,rcLoading=null,rcLogger=null,rcData=null,rcJob=0,rcIdle=0;
+function rcParse(lines,todayStr){
+ const N=s=>String(s||'').normalize('NFKC').replace(/[￥]/g,'¥');
+ const L=lines.map(l=>({raw:N(l.text).trim(),conf:l.conf??90})).filter(l=>l.raw);
+ const flat=s=>s.replace(/\s+/g,'');
+ const AMT=/(-|▲|△)?\s*[¥\\Yy]?\s*(\d{1,3}(?:\s?[,.]\s?\d{3})+|\d{1,7})(?=\s*[軽※*外内税非]?\s*\)?\s*$|\s*[軽※*外内税非)]|\s{2,})/g;
+ const amounts=s=>{const out=[];let m;AMT.lastIndex=0;while((m=AMT.exec(s))){const v=Number(m[2].replace(/[\s,.]/g,''));const neg=!!m[1]&&!/[0-9A-Za-z]/.test(s.charAt(m.index-1));if(v>0&&v<10000000)out.push({v:neg?-v:v,i:m.index,yen:/[¥\\Yy]/.test(m[0])})}return out};
+ const lastAmt=s=>{const a=amounts(s);return a.length?a[a.length-1]:null};
+ const has=(s,re)=>re.test(flat(s));
+ const K={
+  total:/合計|総合計|お買上|お買い上|御買上|お会計|ご請求|御請求|領収金額|お支払金額|お支払い金額|税込計/,
+  notTotal:/小計|対象|消費税|内税|外税|税額|税率|点数|品数|買上点/,
+  sub:/小計/,tax:/対象|消費税|内税|外税|税額|税率/,
+  tender:/お預|預り|預かり|お釣|釣銭|おつり|釣り/,
+  pay:/クレジット|カード|電子マネー|交通系|Suica|PASMO|manaca|nanaco|WAON|Edy|iD|QUICPay|PayPay|d払い|auPAY|楽天ペイ|メルペイ|QR|支払/i,
+  disc:/値引|割引|クーポン|ポイント利用|ポイント値引/,
+  point:/ポイント|pt|P残高|付与/i,
+  meta:/TEL|電話|〒|登録番号|No\.|レジ(?!ット)|テーブル|人数|客数|卓番|責|担当|取引|伝票|端末|http|www|領収|レシート|ありがとう|いらっしゃい|ご来店|またのお越し/i
+ };
+ // date
+ const today=todayStr,ty=Number(today.slice(0,4));
+ const valid=(y,m,d)=>{if(m<1||m>12||d<1)return false;const dim=new Date(Date.UTC(y,m,0)).getUTCDate();return d<=dim};
+ const iso=(y,m,d)=>y+'-'+String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+ const fixes=d=>{let out=[''];for(const c of d)out=out.flatMap(x=>/[689]/.test(c)?[x+c,x+'0']:[x+c]);return out};
+ let date='',dateLine=-1;
+ const tryDate=(Y,M,D)=>{for(const y of fixes(Y))for(const m of fixes(M))for(const d of fixes(D)){let yy=Number(y);if(yy<100)yy+=2000;const mm=Number(m),dd=Number(d);if(yy<ty-1||yy>ty||!valid(yy,mm,dd))continue;const s=iso(yy,mm,dd);if(s<=today)return s}return ''};
+ L.forEach((l,i)=>{if(date)return;const s=flat(l.raw);let m;
+  if((m=s.match(/(2[0-9]{3})[年\/.\-]([0-9]{1,2})[月\/.\-]([0-9]{1,2})/))||(m=s.match(/(2[0-9]{3})[\/.\-]([0-9]{2})[71]([0-9]{2})(?![0-9])/))){date=tryDate(m[1],m[2],m[3])}
+  else if((m=s.match(/(?:令和|R)([0-9]{1,2})[年\/.\-]([0-9]{1,2})[月\/.\-]([0-9]{1,2})/))){date=tryDate(String(2018+Number(m[1])),m[2],m[3])}
+  else if((m=s.match(/(?:^|[^0-9])([0-9]{2})[\/.]([0-9]{1,2})[\/.]([0-9]{1,2})(?![0-9])/))&&!/TEL|電話|[0-9]{3,}-/.test(l.raw)){date=tryDate(m[1],m[2],m[3])}
+  if(date)dateLine=i});
+ // classify
+ let firstSum=L.length;
+ L.forEach((l,i)=>{if(i<firstSum&&(has(l.raw,K.sub)||(has(l.raw,K.total)&&!has(l.raw,K.notTotal))))firstSum=i});
+ const totals=[],pays=[],subs=[],items=[],discs=[],others=[];let totalIdx=-1;
+ const dateish=s=>/年.{0,3}月|[0-9]{1,2}\s*:\s*:?\s*[0-9]{2}|[0-9]{4}\s*[\/.\-]\s*[0-9]{1,2}\s*[\/.\-7]/.test(s);
+ L.forEach((l,i)=>{const s=l.raw,a=lastAmt(s);if(!a||i===dateLine||dateish(s))return;
+  if(has(s,K.tender)||has(s,K.tax)||has(s,K.meta)&&!has(s,K.total))return;
+  if(has(s,K.total)&&!has(s,K.notTotal)){totals.push(a.v);if(totalIdx<0)totalIdx=i;return}
+  if(has(s,K.sub)){subs.push(a.v);return}
+  if(i>dateLine&&(has(s,K.disc)||a.v<0)){discs.push(-Math.abs(a.v));return}
+  if(has(s,K.point))return;
+  if(i>firstSum&&has(s,K.pay)){pays.push(a.v);return}
+  if(i<firstSum&&i>dateLine){const name=s.slice(0,a.i).replace(/[¥\\]\s*$/,'').replace(/\s{2,}/g,' ').replace(/[*※]+/g,'').trim();
+   if(/[\p{L}]/u.test(name)&&name.length>=1){const before=items.reduce((n,x)=>n+x.amount,0)+discs.reduce((n,x)=>n+x,0);if(items.length>=2&&a.v===before){subs.push(a.v);return}items.push({name,amount:a.v,conf:l.conf});return}}
+  others.push(a.v)});
+ const itemSum=items.reduce((n,x)=>n+x.amount,0)+discs.reduce((n,x)=>n+x,0);
+ let pick=totals[0]||pays[0]||subs[subs.length-1]||(items.length?itemSum:0)||Math.max(0,...others);
+ // 0 を 6・8・9 と読み違えやすいので、桁の形が同じ金額どうしは 0 の多いほう（明細の合計と合うほう）を採る
+ const skel=v=>String(v).replace(/[0689]/g,'0'),zeros=v=>(String(v).match(/0/g)||[]).length;
+ const others2=[...pays,...subs,itemSum].filter(v=>v>0&&v!==pick&&skel(v)===skel(pick));
+ if(pick&&others2.length){const best=[pick,...others2].sort((a,b)=>(b===itemSum)-(a===itemSum)||zeros(b)-zeros(a))[0];pick=best}
+ const agree=[...pays,...subs,itemSum].filter(v=>v===pick).length;
+ const candidates=[...new Set([...totals,...pays,...subs,itemSum].filter(v=>v>0&&v!==pick))].slice(0,3);
+ // store
+ const CHAIN=[
+  [/セブン-?イレブン|7-ELEVEN|SEVEN-ELEVEN/i,'セブン-イレブン','食費'],[/ファミリーマート|FamilyMart/i,'ファミリーマート','食費'],[/ローソン|LAWSON/i,'ローソン','食費'],[/ミニストップ/,'ミニストップ','食費'],[/デイリーヤマザキ/,'デイリーヤマザキ','食費'],
+  [/イオン|AEON|マックスバリュ/i,'','食費'],[/西友|ライフ|イトーヨーカドー|ヨーカドー|業務スーパー|アピタ|ピアゴ|バロー|ヤオコー|オーケー|生協|コープ|フィール|カネスエ|ヨシヅヤ|成城石井|まいばすけっと|スーパー|マート|ストア|フレッシュ|食品/,'','食費'],
+  [/マツモトキヨシ|スギ薬局|ウエルシア|ツルハ|ココカラファイン|サンドラッグ|クスリのアオキ|V・?drug|ドラッグ|薬局|薬店/i,'','日用品'],
+  [/ダイソー|DAISO|セリア|キャンドゥ|ニトリ|無印良品|カインズ|コメリ|DCM|ホームセンター|ドン・?キホーテ/i,'','日用品'],
+  [/ENE[O0]S|エネオス|出光|apollo|コスモ石油|エッソ|シェル|昭和シェル|宇佐美|ガソリン|石油|給油|スタンド|[^A-Z]SS(?![A-Z])/i,'','交通・ガソリン'],[/JR|鉄道|バス|タクシー|駐車|パーキング|地下鉄/i,'','交通・ガソリン'],
+  [/マクドナルド|McDonald|スターバックス|STARBUCKS|ドトール|コメダ|タリーズ|すき家|吉野家|松屋|ガスト|サイゼリヤ|くら寿司|スシロー|はま寿司|丸亀製麺|ミスタードーナツ|モスバーガー|ケンタッキー|CoCo壱|ココイチ|食堂|レストラン|カフェ|CAFE|珈琲|コーヒー店|ラーメン|らーめん|寿司|居酒屋|焼肉|うどん|そば/i,'','外食'],
+  [/ユニクロ|UNIQLO|GU|しまむら|美容|ヘア|サロン|ZARA|H&M/i,'','美容・衣服'],
+  [/病院|医院|クリニック|歯科|調剤/,'','医療'],[/映画|シネマ|TOHO|カラオケ|書店|ブックオフ|ゲーム/i,'','娯楽']];
+ const head=L.slice(0,dateLine>0?dateLine:Math.min(6,L.length));
+ const storeLine=head.find(l=>l.conf>=55&&/[\p{L}]{2,}/u.test(flat(l.raw))&&!has(l.raw,K.meta)&&!/[0-9].*(市|区|町|丁目|番地)|(市|区|町|丁目|番地).*[0-9]|^[0-9\-:()\s]+$/.test(l.raw)&&!lastAmt(l.raw));
+ let store=storeLine?storeLine.raw.replace(/\s{2,}/g,' ').slice(0,40):'',category='',chain='';
+ const all=flat(L.map(l=>l.raw).join(' '));
+ const headTxt=flat(head.map(l=>l.raw).join(' ')+' '+store);
+ for(const [re,name,cat] of CHAIN){if(re.test(headTxt)||name&&re.test(all)){category=cat;chain=name;break}}
+ if(chain&&!flat(store).includes(flat(chain)))store=chain+(store&&/店$/.test(store)?' '+store:'');
+ if(!category&&items.some(x=>/薬|洗剤|ティッシュ|シャンプー|トイレ/.test(x.name)))category='日用品';
+ if(!category&&items.length)category='食費';
+ // method
+ const pay=L.map(l=>flat(l.raw)).join(' ');
+ const method=/クレジット|VISA|JCB|Master|AMEX|ダイナース|カード払/i.test(pay)?'クレジットカード':/電子マネー|交通系|Suica|PASMO|manaca|nanaco|WAON|Edy|iD|QUICPay|PayPay|d払い|auPAY|楽天ペイ|メルペイ/i.test(pay)?'電子マネー':/お預|預り|預かり|お釣|釣銭|現金/.test(pay)?'現金':'';
+ let method2=method;if(!method2&&pick&&totalIdx>=0){const after=L.slice(totalIdx+1).map(l=>lastAmt(l.raw)).filter(Boolean).map(a=>a.v).filter(v=>v>0);if(after.some(x=>x>pick&&after.includes(x-pick)))method2='現金'}
+ return {store,date,total:pick,candidates,items:items.slice(0,30),itemSum,check:pick&&agree>0?'ok':pick?'check':'none',category:category||'その他',method:method2};
+}
+function rcLoadScript(){if(window.Tesseract)return Promise.resolve();return new Promise((ok,ng)=>{const s=document.createElement('script');s.src=RC_BASE+'tesseract.min.js';s.onload=ok;s.onerror=()=>{s.remove();ng(Error('読み取りの準備ができませんでした。インターネットに接続してから、もう一度お試しください。'))};document.head.appendChild(s)})}
+function rcGetWorker(){
+ clearTimeout(rcIdle);
+ if(rcWorker)return Promise.resolve(rcWorker);
+ if(!rcLoading)rcLoading=(async()=>{await rcLoadScript();const base=new URL(RC_BASE,location.href).href;
+  const w=await Tesseract.createWorker('jpn',1,{workerPath:base+'worker.min.js',corePath:base,langPath:base,workerBlobURL:false,gzip:true,logger:m=>{if(rcLogger)rcLogger(m)},errorHandler:()=>{}});
+  await w.setParameters({tessedit_pageseg_mode:'6',preserve_interword_spaces:'1'});rcWorker=w;return w})().catch(e=>{rcLoading=null;throw /読み取り/.test(e?.message||'')?e:Error('読み取りの準備ができませんでした。インターネットに接続してから、もう一度お試しください。')});
+ return rcLoading;
+}
+async function rcPrepare(file){
+ if(!file)throw Error('写真が選ばれていません。');
+ if(file.type&&!/^image\//.test(file.type))throw Error('画像のファイルを選んでください。');
+ if(file.size>30e6)throw Error('写真のサイズが大きすぎます（30MBまで）。');
+ let src=null;
+ try{src=await createImageBitmap(file,{imageOrientation:'from-image'})}catch(e){
+  src=await new Promise((ok,ng)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>ng(Error('この写真は開けませんでした。JPEGかPNGの写真でお試しください。'));im.src=r.result};r.onerror=()=>ng(Error('写真を読み込めませんでした。'));r.readAsDataURL(file)})}
+ const w0=src.width,h0=src.height,long=Math.max(w0,h0),scale=long>2200?2200/long:long<1200?1200/long:1;
+ const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w0*scale));c.height=Math.max(1,Math.round(h0*scale));
+ const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(src,0,0,c.width,c.height);if(src.close)src.close();
+ const t=document.createElement('canvas'),ts=Math.min(1,480/Math.max(c.width,c.height));t.width=Math.round(c.width*ts);t.height=Math.round(c.height*ts);t.getContext('2d').drawImage(c,0,0,t.width,t.height);
+ const d=g.getImageData(0,0,c.width,c.height),p=d.data,hist=new Uint32Array(256),n=c.width*c.height;
+ for(let i=0;i<p.length;i+=4){const y=(p[i]*299+p[i+1]*587+p[i+2]*114)/1000|0;p[i]=y;hist[y]++}
+ let lo=0,hi=255,acc=0;for(;lo<254;lo++){acc+=hist[lo];if(acc>n*.01)break}acc=0;for(;hi>1;hi--){acc+=hist[hi];if(acc>n*.01)break}
+ const span=Math.max(24,hi-lo);for(let i=0;i<p.length;i+=4){const v=Math.max(0,Math.min(255,(p[i]-lo)*255/span));p[i]=p[i+1]=p[i+2]=v}
+ g.putImageData(d,0,0);
+ return {canvas:c,thumb:t.toDataURL('image/jpeg',.72)};
+}
+function rcStart(){
+ showSheet('<div class="sheet-heading"><h2>レシートを読み取る</h2>'+btn('close',icon('close'),'icon-btn','aria-label="閉じる"')+'</div>'+
+ '<p class="rc-lead">金額・日付・お店の名前を読み取って、支出の入力欄に入れます。保存する前に内容を確認できます。</p>'+
+ '<div class="rc-pick">'+btn('rcPick',icon('camera')+'<span>カメラで撮る</span>','rc-pick-btn primary-ish','data-capture="1"')+btn('rcPick',icon('upload')+'<span>写真から選ぶ</span>','rc-pick-btn','data-capture="0"')+'</div>'+
+ '<ul class="rc-tips"><li>レシート全体が入るように、真上から明るい場所で撮ってください。</li><li>しわや折れ目はのばすと読み取りやすくなります。</li></ul>'+
+ '<p class="rc-privacy">'+icon('shield')+'<span>写真はこの端末の中だけで読み取ります。保存や送信はしません。'+(rcWorker?'':'初回だけ、読み取り用のデータ（約6MB）をダウンロードします。')+'</span></p>','レシートを読み取る');
+}
+function rcPick(capture){
+ const f=document.createElement('input');f.type='file';f.accept='image/*';if(capture)f.setAttribute('capture','environment');f.hidden=true;
+ f.addEventListener('change',()=>{const file=f.files&&f.files[0];f.remove();if(file)rcRun(file)},{once:true});
+ document.body.appendChild(f);f.click();setTimeout(()=>{if(document.body.contains(f)&&!f.files?.length)f.remove()},120000);
+}
+function rcProgressSheet(thumb){
+ showSheet('<div class="sheet-heading"><h2>読み取っています</h2>'+btn('rcCancel',icon('close'),'icon-btn','aria-label="やめる"')+'</div><div class="rc-work">'+(thumb?'<img class="rc-thumb" alt="読み取り中のレシート" src="'+thumb+'">':'')+'<div><p id="rcStatus" role="status">写真を準備しています…</p><div class="rc-bar" aria-hidden="true"><span id="rcBar"></span></div><p class="tiny" id="rcNote"></p></div></div>','読み取り中');
+}
+function rcSetStatus(text,ratio,note){const s=$('#rcStatus'),b=$('#rcBar'),n=$('#rcNote');if(s&&text)s.textContent=text;if(b&&ratio!=null)b.style.width=Math.round(Math.max(.04,Math.min(1,ratio))*100)+'%';if(n&&note!=null)n.textContent=note}
+async function rcRun(file){
+ const job=++rcJob;rcProgressSheet('');
+ try{
+  const img=await rcPrepare(file);if(job!==rcJob)return;
+  rcProgressSheet(img.thumb);
+  rcLogger=m=>{if(job!==rcJob)return;const s=String(m.status||'');
+   if(/recogniz/.test(s))rcSetStatus('文字を読み取っています…',.25+.75*(m.progress||0),'');
+   else rcSetStatus('読み取りの準備をしています…',.2*(m.progress||0),rcWorker?'':'初回だけ、読み取り用のデータをダウンロードします。')};
+  const w=await rcGetWorker();if(job!==rcJob)return;
+  rcSetStatus('文字を読み取っています…',.25,'');
+  const r=await w.recognize(img.canvas,{},{blocks:true,text:true});if(job!==rcJob)return;
+  const lines=(r.data.blocks||[]).flatMap(b=>(b.paragraphs||[]).flatMap(p=>(p.lines||[]).map(l=>({text:l.text,conf:l.confidence}))));
+  const parsed=rcParse(lines.length?lines:String(r.data.text||'').split('\n').map(text=>({text,conf:70})),today());
+  rcData={...parsed,thumb:img.thumb};rcLogger=null;
+  // 使い終わったら数分で読み取り部分を閉じて、端末のメモリを空ける
+  clearTimeout(rcIdle);rcIdle=setTimeout(()=>{const w=rcWorker;rcWorker=null;rcLoading=null;if(w)w.terminate().catch(()=>{})},180000);
+  if(!parsed.total&&!parsed.items.length&&!parsed.store){rcFail('文字を読み取れませんでした。レシート全体が入るように、明るい場所でもう一度撮ってください。');return}
+  rcResult();
+ }catch(e){if(job===rcJob){rcLogger=null;rcFail(e?.message||'読み取りに失敗しました。')}}
+}
+function rcFail(msg){showSheet('<div class="sheet-heading"><h2>読み取れませんでした</h2>'+btn('close',icon('close'),'icon-btn','aria-label="閉じる"')+'</div><p class="rc-lead">'+esc(msg)+'</p><div class="actions">'+btn('rcLegacy','自分で入力する','ghost')+btn('rcStart','もう一度撮る','primary')+'</div>','読み取りの結果');}
+function rcNoteText(d){if(!d.items.length)return '';let s='レシート：';for(const x of d.items){const t=x.name.slice(0,16)+' '+x.amount.toLocaleString('ja-JP')+'円';if((s+t).length>190){s+='…';break}s+=(s.endsWith('：')?'':'、')+t}return s}
+function rcResult(){
+ const d=rcData;if(!d)return;
+ const sumOk=d.check==='ok',itemsText=d.items.length?'明細 '+d.items.length+'件の合計 '+fmt(d.itemSum):'';
+ const badge=!d.total?'<p class="rc-check warn">'+icon('info')+'<span>合計金額が見つかりませんでした。金額を入力してください。</span></p>':sumOk?'<p class="rc-check ok">'+icon('check')+'<span>読み取った合計が'+(d.items.length&&d.itemSum===d.total?'明細の合計':'支払額')+'と一致しました。</span></p>':'<p class="rc-check warn">'+icon('info')+'<span>金額が正しいか確認してください。'+(itemsText?'（'+esc(itemsText)+'）':'')+'</span></p>';
+ const chips=d.candidates.length?'<div class="rc-chips" aria-label="ほかの金額の候補">'+d.candidates.map(v=>btn('rcAmt',esc(fmt(v)),'','data-v="'+v+'"')).join('')+'</div>':'';
+ const method=METHODS.includes(d.method)?d.method:state.preferences.method;
+ showSheet('<div class="sheet-heading"><h2>読み取った内容</h2>'+btn('close',icon('close'),'icon-btn','aria-label="閉じる"')+'</div>'+
+ '<div class="rc-summary">'+(d.thumb?'<img class="rc-thumb" alt="読み取ったレシート" src="'+d.thumb+'">':'')+'<div>'+badge+(d.date?'':'<p class="rc-check warn">'+icon('calendar')+'<span>日付が見つからないため、きょうにしています。</span></p>')+'</div></div>'+
+ '<form id="rcForm" class="rc-form" novalidate>'+
+ field('金額','rc_amount','<div class="rc-amount"><span>¥</span><input id="rc_amount" name="rc_amount" type="number" inputmode="numeric" min="1" max="99999999" step="1" value="'+(d.total||'')+'" required></div>'+chips,'rc-amt-field')+
+ field('内容','rc_desc','<input id="rc_desc" name="rc_desc" type="text" maxlength="120" value="'+esc(d.store||'')+'" placeholder="お店の名前など">')+
+ field('日付','rc_date','<input id="rc_date" name="rc_date" type="date" value="'+esc(d.date||today())+'" max="'+esc(today())+'">')+
+ field('カテゴリ','rc_cat',select('rc_cat',CATS,CATS.includes(d.category)?d.category:'その他'))+
+ field('支払方法','rc_method',select('rc_method',METHODS,method))+
+ (d.items.length?'<label class="rc-keep"><input type="checkbox" id="rc_items" name="rc_items" checked><span>読み取った明細をメモに残す</span></label><details class="rc-items"><summary>読み取った明細（'+d.items.length+'件）</summary><ul>'+d.items.map(x=>'<li><span>'+esc(x.name)+'</span><b>'+esc(fmt(x.amount))+'</b></li>').join('')+'</ul><p class="tiny">読み違いがある場合は、メモを入力画面で直せます。</p></details>':'')+
+ '<p class="rc-error" id="rcError" role="alert"></p></form>'+
+ '<div class="actions">'+btn('rcStart',icon('camera')+' 撮り直す','ghost')+btn('rcUse','入力画面へ進む','primary')+'</div><p class="rc-foot">次の画面で口座を選んで保存します。</p>','読み取った内容');
+}
+function rcUse(){
+ const f=$('#rcForm');if(!f)return;const amount=Math.round(Number(f.elements.rc_amount.value));
+ if(!(amount>0&&amount<1e8)){$('#rcError').textContent='金額を入力してください。';f.elements.rc_amount.focus();return}
+ const date=validDate(f.elements.rc_date.value)?f.elements.rc_date.value:today(),method=f.elements.rc_method.value;
+ const note=f.elements.rc_items?.checked?rcNoteText(rcData):'';
+ const t={kind:'expense',amount,date,description:f.elements.rc_desc.value.trim().slice(0,120),category:CATS.includes(f.elements.rc_cat.value)?f.elements.rc_cat.value:'その他',method:METHODS.includes(method)?method:state.preferences.method,recordOnly:['クレジットカード','その他カード'].includes(method),note};
+ closeModal();rcData=null;newEntry(t);setTimeout(()=>toast(t.recordOnly?'読み取った内容を入れました。カード払いは「記録のみ」にしています。':'読み取った内容を入れました。口座を選んで保存してください。'),60);
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-action]');if(!b)return;const a=b.dataset.action;
+ if(!['rcStart','rcPick','rcCancel','rcUse','rcAmt','rcLegacy'].includes(a))return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(a==='rcStart')rcStart();
+ else if(a==='rcPick')rcPick(b.dataset.capture==='1');
+ else if(a==='rcCancel'){rcJob++;rcLogger=null;closeModal()}
+ else if(a==='rcAmt'){const i=$('#rc_amount');if(i){i.value=b.dataset.v;i.focus()}}
+ else if(a==='rcUse')rcUse();
+ else if(a==='rcLegacy'){closeModal();cashFlow=null;newEntry()}
+},true);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-action=entryKind]');if(b)setTimeout(()=>{const r=$('.rc-inline');if(r)r.hidden=b.dataset.kind!=='expense'},0)});
+document.addEventListener('submit',e=>{if(e.target.id==='rcForm'){e.preventDefault();e.stopImmediatePropagation();rcUse()}},true);
+const rcOldEntry=entry;
+entry=function(){const h=rcOldEntry();if(editId||cashFlow||!/data-action="entryKind"/.test(h))return h;
+ const box=document.createElement('div');box.innerHTML=h;const kind=box.querySelector('[data-action=entryKind].selected');const seg=kind?.closest('.segmented');
+ if(seg&&kind.dataset.kind==='expense')seg.insertAdjacentHTML('afterend',btn('rcStart',icon('camera')+'<span>レシートを撮って読み取る</span>','rc-inline'));
+ return box.innerHTML};
+
 const cfBaseBack=window.Kakei.back;
 window.Kakei.back=function(){if(cashFlow&&!$('.overlay'))cfBack();else cfBaseBack()};
 window.addEventListener('pagehide',()=>{if(cashFlow){cfRead();cfDraftSave()}});
@@ -5042,6 +5234,54 @@ onScroll();placeIndicator();
 .sum-up,.sum-down,.sum-same,.sum-new{font-weight:700;font-variant-numeric:tabular-nums}
 .sum-up{color:var(--red)}.sum-down{color:var(--green)}.sum-same,.sum-new{color:var(--muted);font-weight:500}
 .bar-delta{grid-column:1 / -1;font-size:11px;margin-top:-3px}
+/* 7.15 レシート読み取り */
+.cf-choice+.cf-spend{margin-bottom:10px!important}
+.rc-entry{--cf-color:var(--accent);--cf-soft:var(--accent-soft);width:100%;margin:0 0 14px;padding:17px!important;min-height:85px!important;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.rc-entry .cf-sign{width:42px;height:45px}
+.rc-entry>span:nth-child(2){flex:1}
+.rc-entry strong{font-size:16px!important}
+.rc-entry small{font-size:12px!important}
+.rc-entry .chev{width:16px;height:16px;color:var(--subtle)}
+.rc-lead{font-size:13px;color:var(--muted);margin:4px 0 16px;line-height:1.75}
+.rc-pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rc-pick-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:104px;border:1px solid var(--line);border-radius:16px;background:var(--surface);font-size:14px;font-weight:700;color:var(--ink)}
+.rc-pick-btn svg{width:28px;height:28px;color:var(--accent)}
+.rc-pick-btn.primary-ish{background:var(--accent-soft);border-color:transparent}
+.rc-tips{margin:16px 0 0;padding-left:18px;font-size:12px;color:var(--muted);line-height:1.8}
+.rc-privacy{display:flex;gap:8px;align-items:flex-start;margin:14px 0 4px;padding:12px;border-radius:12px;background:var(--input);font-size:12px;color:var(--muted);line-height:1.7}
+.rc-privacy svg{width:18px;height:18px;color:var(--green);margin-top:2px;flex-shrink:0}
+.rc-work{display:flex;gap:16px;align-items:center;padding:8px 0 16px}
+.rc-work>div{flex:1;min-width:0}
+.rc-thumb{width:84px;max-height:150px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);flex-shrink:0;background:#fff}
+#rcStatus{font-weight:700;font-size:14px;margin-bottom:10px}
+.rc-bar{height:6px;border-radius:6px;background:var(--input);overflow:hidden}
+.rc-bar>span{display:block;height:100%;width:4%;background:var(--accent);border-radius:6px;transition:width .3s}
+.rc-summary{display:flex;gap:14px;align-items:flex-start;margin:4px 0 6px}
+.rc-summary>div{flex:1;min-width:0;display:grid;gap:8px}
+.rc-check{display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.6;padding:10px 12px;border-radius:12px;margin:0}
+.rc-check svg{width:17px;height:17px;flex-shrink:0;margin-top:1px}
+.rc-check.ok{background:var(--green-soft);color:var(--green)}
+.rc-check.warn{background:#fff3e3;color:#8a4500}
+:root[data-theme=dark] .rc-check.warn{background:#3b2a1f;color:#ffc98a}
+.rc-amount{display:flex;align-items:center;gap:6px;width:100%}
+.rc-amount>span{font-weight:700;color:var(--muted)}
+.rc-amount input{font-size:20px!important;font-weight:700;font-variant-numeric:tabular-nums;min-width:0;flex:1}
+.rc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rc-chips button{min-height:44px;padding:6px 12px;border-radius:99px;background:var(--input);font-size:12px;color:var(--ink);font-variant-numeric:tabular-nums}
+.rc-form .field .control{flex-wrap:wrap}
+.rc-amt-field>label{align-self:flex-start;margin-top:13px}
+.rc-keep{display:flex;align-items:center;gap:10px;min-height:44px;font-size:13px;margin-top:6px}
+.rc-keep input{width:20px;height:20px;accent-color:var(--accent)}
+.rc-items summary{min-height:44px;display:flex;align-items:center;font-size:13px;color:var(--accent);font-weight:600;cursor:pointer}
+.rc-items ul{list-style:none;margin:0;padding:0}
+.rc-items li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.rc-items li b{font-variant-numeric:tabular-nums;font-weight:600}
+.rc-error{color:var(--red);font-size:12px;margin:6px 0 0}
+.rc-error:empty{display:none}
+.rc-foot{text-align:center;font-size:11px;color:var(--muted);margin-top:8px}
+.rc-inline{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:10px 0 0;min-height:48px;border:1px dashed var(--line);border-radius:14px;color:var(--accent);font-size:13px;font-weight:700;background:var(--surface)}
+.rc-inline svg{width:19px;height:19px}
+.rc-inline[hidden]{display:none}
 </style><script id="pwa-boot">
 (function(){try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(_){}
 if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}

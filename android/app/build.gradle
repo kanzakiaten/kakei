@@ -36,5 +36,6 @@ android {
 }
 
 dependencies {
+    implementation 'androidx.core:core:1.6.0'  // FileProvider（Kotlin を含まない版）
     implementation 'androidx.webkit:webkit:1.11.0'
 }
