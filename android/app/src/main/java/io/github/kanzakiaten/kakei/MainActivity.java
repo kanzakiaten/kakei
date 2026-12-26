@@ -3,7 +3,9 @@ package io.github.kanzakiaten.kakei;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.res.Configuration;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.provider.MediaStore;
 import android.util.Base64;
@@ -41,6 +43,8 @@ public class MainActivity extends Activity {
     private Uri cameraUri;
     private byte[] pendingBytes;
     private long lastBack;
+    /** スマホがダークモードか。WebView は AppTheme の明暗を見て「端末に合わせる」を決める。 */
+    private boolean night;
 
     /** ダウンロード用のリンクを押したとき、ファイルを端末に保存する。 */
     private static final String DOWNLOAD_HOOK =
@@ -53,11 +57,19 @@ public class MainActivity extends Activity {
         "var r=new FileReader();r.onload=function(){KakeiApk.saveFile(String(r.result),name,b.type||'application/octet-stream')};r.readAsDataURL(b);return}" +
         "return clk.apply(this,arguments)};})();";
 
+    /** 画面のテーマ（data-theme）が変わるたびに、上下のバーの色を合わせる。 */
+    private static final String THEME_HOOK =
+        "(function(){if(window.__kakeiTheme)return;window.__kakeiTheme=1;var r=document.documentElement;" +
+        "function f(){var t=r.getAttribute('data-theme');if(t)KakeiApk.setDark(t==='dark')}" +
+        "new MutationObserver(f).observe(r,{attributes:true,attributeFilter:['data-theme']});f()})();";
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        night = isNight(getResources().getConfiguration());
         web = new WebView(this);
         setContentView(web);
+        applyBars(night);
 
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -88,6 +100,7 @@ public class MainActivity extends Activity {
                 if (!WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
                     view.evaluateJavascript(DOWNLOAD_HOOK, null);
                 }
+                view.evaluateJavascript(THEME_HOOK, null);
             }
 
             @Override
@@ -131,6 +144,37 @@ public class MainActivity extends Activity {
         else web.loadUrl(START);
     }
 
+    private static boolean isNight(Configuration c) {
+        return (c.uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        if (isNight(newConfig) == night) return;
+        night = !night;
+        // 画面を作り直すと入力中の内容が消えるので、土台のテーマだけ差し替える
+        setTheme(R.style.AppTheme);
+        getTheme().applyStyle(R.style.AppTheme, true);
+        // WebView は設定が変わったときに土台の明暗を見直す。値を戻して見直しだけさせる
+        WebSettings s = web.getSettings();
+        s.setMediaPlaybackRequiresUserGesture(false);
+        s.setMediaPlaybackRequiresUserGesture(true);
+    }
+
+    /** 上下のバーと読み込み中の背景を、画面の明るさに合わせる。 */
+    private void applyBars(boolean dark) {
+        int color = getColor(dark ? R.color.base_dark : R.color.base_light);
+        web.setBackgroundColor(color);
+        getWindow().setStatusBarColor(color);
+        getWindow().setNavigationBarColor(color);
+        int light = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
+        if (Build.VERSION.SDK_INT >= 26) light |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+        View decor = getWindow().getDecorView();
+        int flags = decor.getSystemUiVisibility();
+        decor.setSystemUiVisibility(dark ? flags & ~light : flags | light);
+    }
+
     private Intent openIntent(String type) {
         Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
         i.addCategory(Intent.CATEGORY_OPENABLE);
@@ -157,9 +201,10 @@ public class MainActivity extends Activity {
     }
 
     private void showOffline() {
-        String html = "<html><head><meta name=viewport content='width=device-width,initial-scale=1'></head>" +
-            "<body style='font-family:sans-serif;background:#f3f4fa;color:#161d33;padding:40px 24px;text-align:center'>" +
-            "<h2>家計ポケットを読み込めません</h2><p style='color:#5b6580;line-height:1.8'>はじめて開くときは、インターネットへの接続が必要です。<br>接続を確認してから、もう一度お試しください。</p>" +
+        String html = "<html><head><meta name=viewport content='width=device-width,initial-scale=1'>" +
+            "<style>body{font-family:sans-serif;background:#f3f4fa;color:#161d33;padding:40px 24px;text-align:center}p{color:#5b6580;line-height:1.8}" +
+            "@media(prefers-color-scheme:dark){body{background:#0d1118;color:#eef1f7}p{color:#a8b2c4}}</style></head>" +
+            "<body><h2>家計ポケットを読み込めません</h2><p>はじめて開くときは、インターネットへの接続が必要です。<br>接続を確認してから、もう一度お試しください。</p>" +
             "<p><a href='" + START + "' style='display:inline-block;padding:14px 28px;border-radius:16px;background:#4a5cf0;color:#fff;text-decoration:none'>もう一度読み込む</a></p></body></html>";
         web.loadDataWithBaseURL("https://" + HOST + "/kakei/offline", html, "text/html", "utf-8", null);
     }
@@ -173,6 +218,11 @@ public class MainActivity extends Activity {
     }
 
     private class Bridge {
+        @JavascriptInterface
+        public void setDark(final boolean dark) {
+            runOnUiThread(() -> applyBars(dark));
+        }
+
         @JavascriptInterface
         public void saveFile(String dataUrl, String name, String mime) {
             int comma = dataUrl.indexOf(',');
