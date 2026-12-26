@@ -1,5 +1,7 @@
 package io.github.kanzakiaten.kakei;
 
+import android.Manifest;
+import android.accounts.AccountManager;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
@@ -7,7 +9,9 @@ import android.content.res.Configuration;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.provider.CalendarContract;
 import android.provider.MediaStore;
+import android.provider.Settings;
 import android.util.Base64;
 import android.view.View;
 import android.webkit.JavascriptInterface;
@@ -24,9 +28,14 @@ import androidx.core.content.FileProvider;
 import androidx.webkit.WebViewCompat;
 import androidx.webkit.WebViewFeature;
 
+import org.json.JSONException;
+import org.json.JSONObject;
+
 import java.io.File;
 import java.io.OutputStream;
 import java.util.Collections;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 /**
  * 家計ポケット（GitHub Pages版）を表示するアプリ。
@@ -35,9 +44,12 @@ import java.util.Collections;
 public class MainActivity extends Activity {
     private static final String HOST = "kanzakiaten.github.io";
     private static final String START = "https://kanzakiaten.github.io/kakei/index.html";
-    private static final int REQ_FILE = 1, REQ_SAVE = 2;
+    private static final int REQ_FILE = 1, REQ_SAVE = 2, REQ_CALENDAR = 3, REQ_ACCOUNT = 4;
+    /** カレンダーの読み書きは1件ずつ順番に行う。 */
+    private static final ExecutorService CALENDAR = Executors.newSingleThreadExecutor();
 
     private WebView web;
+    private CalendarSync calendar;
     private ValueCallback<Uri[]> fileCallback;
     /** カメラで撮った写真の保存先（アプリのキャッシュ内）。レシート読み取りで使う。 */
     private Uri cameraUri;
@@ -67,6 +79,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         night = isNight(getResources().getConfiguration());
+        calendar = new CalendarSync(this);
         web = new WebView(this);
         setContentView(web);
         applyBars(night);
@@ -217,7 +230,103 @@ public class MainActivity extends Activity {
         }
     }
 
+    private void calendarChanged() {
+        web.evaluateJavascript("window.PocketCalendarChanged&&PocketCalendarChanged()", null);
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] results) {
+        super.onRequestPermissionsResult(requestCode, permissions, results);
+        if (requestCode == REQ_CALENDAR) calendarChanged();
+    }
+
+    private void openCalendarSettings(String target) {
+        Intent i;
+        switch (target) {
+            case "calendar":
+                i = new Intent(Intent.ACTION_VIEW, CalendarContract.CONTENT_URI.buildUpon()
+                    .appendPath("time").appendPath(String.valueOf(System.currentTimeMillis())).build());
+                break;
+            case "accounts":
+                i = new Intent(Settings.ACTION_SYNC_SETTINGS);
+                break;
+            case "add":
+                i = new Intent(Settings.ACTION_ADD_ACCOUNT).putExtra(Settings.EXTRA_ACCOUNT_TYPES, new String[]{"com.google"});
+                break;
+            case "app":
+                i = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()));
+                break;
+            case "verify":
+                i = AccountManager.newChooseAccountIntent(null, null, new String[]{"com.google"}, null, null, null, null);
+                break;
+            default:
+                return;
+        }
+        try {
+            if (target.equals("verify")) startActivityForResult(i, REQ_ACCOUNT);
+            else startActivity(i);
+        } catch (ActivityNotFoundException e) {
+            Toast.makeText(this, "この端末では開けません", Toast.LENGTH_SHORT).show();
+        }
+    }
+
     private class Bridge {
+        @JavascriptInterface
+        public String calendarStatus() {
+            try {
+                return calendar.status().toString();
+            } catch (JSONException | RuntimeException e) {
+                return "{\"enabled\":false,\"permission\":false}";
+            }
+        }
+
+        @JavascriptInterface
+        public void calendarPermission() {
+            runOnUiThread(() -> requestPermissions(
+                new String[]{Manifest.permission.READ_CALENDAR, Manifest.permission.WRITE_CALENDAR}, REQ_CALENDAR));
+        }
+
+        @JavascriptInterface
+        public void calendarOpenSettings(String target) {
+            runOnUiThread(() -> openCalendarSettings(target));
+        }
+
+        /** 予定の一覧を受け取り、裏でカレンダーに反映する。受け取れなければ理由を返す。 */
+        @JavascriptInterface
+        public String saveCalendarPlan(String json) {
+            try {
+                calendar.savePlan(json);
+            } catch (Exception e) {
+                return "予定の内容を読み取れませんでした。";
+            }
+            CALENDAR.execute(() -> {
+                try {
+                    calendar.sync();
+                } catch (Exception e) {
+                    // 理由は calendarStatus() の error に残り、連携の画面に出る
+                }
+            });
+            return "";
+        }
+
+        @JavascriptInterface
+        public void calendarRequest(String id, String action, String json) {
+            CALENDAR.execute(() -> {
+                JSONObject out = new JSONObject();
+                try {
+                    try {
+                        out.put("data", calendar.run(action, new JSONObject(json))).put("ok", true);
+                    } catch (Exception e) {
+                        out.put("ok", false).put("message", e.getMessage() == null ? "連携に失敗しました。" : e.getMessage());
+                    }
+                } catch (JSONException e) {
+                    return;
+                }
+                String js = "(function(f){if(f)f(" + JSONObject.quote(out.toString()) + ")})((window.PocketCallbacks||{})[" + JSONObject.quote(id) + "])";
+                runOnUiThread(() -> web.evaluateJavascript(js, null));
+            });
+        }
+
         @JavascriptInterface
         public void setDark(final boolean dark) {
             runOnUiThread(() -> applyBars(dark));
@@ -260,6 +369,8 @@ public class MainActivity extends Activity {
                 fileCallback = null;
             }
             cameraUri = null;
+        } else if (requestCode == REQ_ACCOUNT) {
+            if (resultCode == RESULT_OK) calendarChanged();
         } else if (requestCode == REQ_SAVE) {
             byte[] bytes = pendingBytes;
             pendingBytes = null;

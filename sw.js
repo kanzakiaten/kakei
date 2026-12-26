@@ -1,4 +1,4 @@
-const CACHE='kakei-pocket-v7.15.0';
+const CACHE='kakei-pocket-v7.15.1';
 // レシート読み取り用のファイル（約6MB）は版の更新で消さず、ライブラリの版が変わったときだけ入れ替える
 const OCR='kakei-ocr-5.1.1-jpn-best-int';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
